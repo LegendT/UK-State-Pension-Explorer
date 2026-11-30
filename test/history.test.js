@@ -120,3 +120,19 @@ test("the table export covers the years shown, with the calculated columns when 
   assert.deepEqual(withRule[0].split(","), [...plain[0].split(",").slice(0, 6), "calculated_earnings_from_2020/21", "calculated_cash_gbp", ...plain[0].split(",").slice(6)]);
   assert.equal(withRule.length, plain.length);
 });
+
+test("the rates announced for 2027/28 follow from the current rates, the announced increase and 5p rounding", () => {
+  const figures = JSON.parse(readFileSync(new URL("../src/_data/figures.json", import.meta.url)));
+  const tenths = Math.round(figures["uprating-2027"].value * 10);
+  for (const [now, next] of [["nsp-full-weekly", "nsp-full-weekly-2027"], ["bsp-full-weekly", "bsp-full-weekly-2027"]]) {
+    assert.equal(applyIncrease(Math.round(figures[now].value * 100), tenths).pence, Math.round(figures[next].value * 100), next);
+  }
+  // Announced, never current: each is labelled as announced and takes effect after the rate it follows.
+  for (const [now, next] of [["nsp-full-weekly", "nsp-full-weekly-2027"], ["bsp-full-weekly", "bsp-full-weekly-2027"]]) {
+    assert.equal(figures[next].classification, "announced-rate", next);
+    assert.ok(figures[next].effective_from > figures[now].effective_from, next);
+  }
+  assert.equal(figures["uprating-2027"].classification, "announced-rate");
+  const highest = Math.max(figures["earnings-first-estimate-2026"].value, figures["prices-year-to-sep-2026"].value, 2.5);
+  assert.equal(figures["uprating-2027"].value, highest);
+});

@@ -8,7 +8,7 @@ Rates for the next tax year are usually announced in the autumn and confirmed in
 2. In `src/_data/history.json`, add a year to `years` with the rates in pence, the increase, what decided it, the prices and earnings figures as used, the effective date, the September price index and the two source addresses. Add an `annotation` only for a year that the history chart should mark: one short sentence, taken from the year's `note`. Update `next_year`.
 3. In `src/_data/figures.json`, update `nsp-full-weekly`, `bsp-full-weekly`, `nsp-full-52-weeks` (value and formula), `cpi-linked-uprating-2026`, `nsp-per-qualifying-year`, `pension-credit-single`, `pension-credit-couple`, `attendance-allowance-lower`, `attendance-allowance-higher` and `personal-allowance`. Change `period_label`, `effective_from`, `passage` and `checked_date` as well as the value.
 4. Add a source record for the new rates publication and Order.
-5. Do not publish a rate as current before its effective date. Until then it is an announced rate and must be labelled as one.
+5. Do not publish a rate as current before its effective date. Until then it is an announced rate and must be labelled as one. Once announced, in the autumn, it is held as a figure of its own of the kind `announced-rate`, such as `nsp-full-weekly-2027`, and the overview's section "Next year's rate is announced" shows it (decision 142). In April, move its value into the current figure, add the year to `years`, set `next_year` to the following year with `decided` false, rewrite that section, and remove the announced figures and their test at the end of `test/history.test.js`.
 6. Run `npm test`. The history test fails if a new rate does not follow from the last one, the increase and 5p rounding. If it fails, check the data before anything else.
 7. Run `python3 scripts/check-passages.py`, `npm run build` and `npm run a11y`: the update changes data that pages show.
 8. Read every page that names a tax year in its text. The worked example on the triple lock page names months and years in words. The headings and opening sentences that state what a section's figures show (W27, 13 October 2026) rest on those figures and are typed: on the State Pension page, what people receive; on living on a pension, the research budgets, spending, income and prices sections; on costs, all three sections; on social care, the sums involved. Reread each against its section after the figures change.
@@ -21,8 +21,6 @@ Each figure has a `next_review` trigger; the 51 that had none were filled on 2 O
 
 | Date | Source | Figures |
 | --- | --- | --- |
-| 20 October 2026 | ONS revised earnings, May to July 2026 | `earnings-first-estimate-2026`, `history.json` `next_year` |
-| 21 October 2026 | ONS prices, year to September 2026 | `history.json` `next_year` |
 | 22 October 2026 | DWP take-up estimates, financial year ending 2025 | `pension-credit-take-up`, `pension-credit-unclaimed`, `pension-credit-non-recipients` |
 | 28 October 2026 | Office for Budget Responsibility forecast, published with the Budget. The date is from the Office's forecast timetable, read on 5 October 2026 at obr.uk | The forecasts in table `sp-spending-series`, and any costing of the rule announced for April 2030: `saving-rule-2030-*` |
 | 27 November 2026 | ONS Household Costs Indices | `hci-*` |
@@ -31,6 +29,8 @@ Each figure has a `next_review` trigger; the 51 that had none were filled on 2 O
 | March 2027 | DWP Pensioners' Incomes and Households Below Average Income | `income-*`, `low-income-*`, `material-deprivation`, table `income-fifths` |
 | July 2027 | OBR Fiscal risks and sustainability | `sp-share-gdp-*`, `tl-share-of-rise`, `saving-*-2075`, table `sp-longrun` |
 | 21 September 2027 | DWP benefits statistics | `sp-recipients`, `*-mean-weekly*` |
+| September 2027 | ONS earnings, May to July 2027, the figure for the increase due in April 2028 | `earnings-first-estimate-2026`, replaced by a figure for 2027 |
+| October 2027 | ONS prices, year to September 2027, and the revised earnings figure for May to July 2027 | `prices-year-to-sep-2026` and `earnings-first-estimate-2026`, each replaced by a figure for 2027 |
 
 For each: update the value, period, passage, table reference and `checked_date`. Keep the old value in `statistical_revisions` in the corrections log if a page reader could have relied on it.
 

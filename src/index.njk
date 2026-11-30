@@ -7,6 +7,10 @@ permalink: /
 {%- set nspYear = "nsp-full-52-weeks" | figure -%}
 {%- set bsp = "bsp-full-weekly" | figure -%}
 {%- set next = "earnings-first-estimate-2026" | figure -%}
+{%- set prices = "prices-year-to-sep-2026" | figure -%}
+{%- set rise = "uprating-2027" | figure -%}
+{%- set nspNext = "nsp-full-weekly-2027" | figure -%}
+{%- set bspNext = "bsp-full-weekly-2027" | figure -%}
 
 <header class="rate-block">
   <h1 id="rate-heading">How much is the State Pension?</h1>
@@ -28,7 +32,7 @@ permalink: /
   ["three-things", "Three things to know first"],
   ["journeys", "Where to go next"],
   ["in-the-news", "In the news: what is decided and what is not"],
-  ["next-year", "Next year's rate is not yet decided"],
+  ["next-year", "Next year's rate is announced"],
   ["distinctions", "Distinctions that matter"],
   ["about", "About this site"]
 ]) }}
@@ -102,10 +106,25 @@ permalink: /
 
 <p><a href="/reform-options/social-care/">What is announced, what is in law and what is only reported</a>, with what research bodies and other parties said, is on the pensions and social care page.</p>
 
-<h2 id="next-year">Next year's rate is not yet decided</h2>
+<h2 id="next-year">Next year's rate is announced</h2>
 
-<p>The rate for {{ history.next_year.tax_year }} has not been set. It depends on two figures that are not yet final. Earnings growth for May to July 2026 was first estimated at {{ next.shown }}, and a revised figure is due on {{ history.next_year.earnings_revision_due | dateText }}. The rise in prices for the year to September 2026 is due on {{ history.next_year.prices_due | dateText }}. Until the government announces its decision, any figure for next year is a forecast.</p>
+<p>On {{ ("wms-uprating-2026-10-28" | sourceRecord).published_date | dateText }} the government announced the increase for next year, and on {{ ("dwp-rates-2027-28" | sourceRecord).published_date | dateText }} it published the proposed rates. {{ ("rates-2027-from" | claim).statement }} {{ m.c("rates-2027-from") }} Until then the rates at the top of this page are the ones paid.</p>
+
+{%- set g = ["nsp-full-weekly-2027", "bsp-full-weekly-2027"] | shared %}
+{{ m.sharedNote(g) }}
+<ul class="cards">
+  <li>{{ m.stat(nspNext, "A week, the full new State Pension.", 3, g) }}</li>
+  <li>{{ m.stat(bspNext, "A week, the full basic State Pension.", 3, g) }}</li>
+</ul>
+
+<p>Both rates are due to rise by {{ m.f("uprating-2027") }}, the highest of the three parts of the triple lock.</p>
+{{ m.sourceNote(rise) }}
+
+<p>Earnings grew by {{ m.f("earnings-first-estimate-2026") }} in May to July 2026.</p>
 {{ m.sourceNote(next) }}
+
+<p>Prices rose by {{ m.f("prices-year-to-sep-2026") }} in the year to September 2026, and the floor is 2.5%.</p>
+{{ m.sourceNote(prices) }}
 
 <h2 id="distinctions">Distinctions that matter</h2>
 

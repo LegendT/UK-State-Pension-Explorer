@@ -29,6 +29,16 @@
     "licence": "Open Government Licence v3.0",
     "note": "Rates were confirmed on 16 February 2026. The publication gives no effective dates. Those come from the Up-rating Order."
   },
+  "dwp-rates-2027-28": {
+    "publisher": "Department for Work and Pensions",
+    "title": "Proposed benefit and pension rates 2027 to 2028",
+    "url": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+    "published_date": "2026-11-11",
+    "updated_date": null,
+    "checked_date": "2026-11-30",
+    "licence": "Open Government Licence v3.0",
+    "note": "Proposed rates. The publication says it lists the rates \"as set out in the written ministerial statement\" of 28 October 2026; the statement gives the percentage increases, not the weekly State Pension amounts. The publication gives no effective dates: the statement gives 12 April 2027 for most rates."
+  },
   "govuk-nsp-eligibility": {
     "publisher": "Department for Work and Pensions",
     "title": "The new State Pension: Eligibility",
@@ -548,15 +558,25 @@
     "licence": "Open Government Licence v3.0",
     "note": "The instrument designates the tax year 2010-11 as the start of the earnings link."
   },
-  "ons-awe-2026-09": {
+  "ons-awe-2026-10": {
     "publisher": "Office for National Statistics",
-    "title": "Average weekly earnings in Great Britain: September 2026",
-    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/averageweeklyearningsingreatbritain/september2026",
-    "published_date": "2026-09-15",
+    "title": "Average weekly earnings in Great Britain: October 2026",
+    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/averageweeklyearningsingreatbritain/october2026",
+    "published_date": "2026-10-20",
     "updated_date": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-11-30",
     "licence": "Open Government Licence v3.0",
-    "note": "A first estimate. The revised figure is due on 20 October 2026."
+    "note": "Gives the figure for May to July 2026, 3.9%, as the period before June to August 2026."
+  },
+  "ons-cpi-2026-09": {
+    "publisher": "Office for National Statistics",
+    "title": "Consumer price inflation, UK: September 2026",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/september2026",
+    "published_date": "2026-10-21",
+    "updated_date": null,
+    "checked_date": "2026-11-30",
+    "licence": "Open Government Licence v3.0",
+    "note": null
   },
   "pm-care-2026-07-29": {
     "publisher": "Prime Minister's Office, 10 Downing Street",
@@ -1158,5 +1178,15 @@
     "checked_date": "2026-10-19",
     "licence": "Open Government Licence v3.0",
     "note": "A government news story. The workforce plan is one sentence in it."
+  },
+  "wms-uprating-2026-10-28": {
+    "publisher": "House of Commons",
+    "title": "Statutory review of state pension and benefit rates: 2027/28, written statement HCWS427, made by the Secretary of State for Work and Pensions",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-28/hcws427",
+    "published_date": "2026-10-28",
+    "updated_date": null,
+    "checked_date": "2026-11-30",
+    "licence": "Open Parliament Licence v3.0",
+    "note": "The site answers automated requests with a robot check, so its passages are read in a browser (decision 140)."
   }
 }

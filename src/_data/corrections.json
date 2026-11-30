@@ -1,6 +1,11 @@
 {
   "note": "Corrections to published content. Revisions by a statistics producer, changes in policy and errors made by this project are recorded separately.",
   "errors": [],
-  "policy_changes": [],
+  "policy_changes": [
+    {
+      "date": "2026-11-30",
+      "text": "The overview said that next year's rate was not yet decided. The government announced the increase for 2027/28 on 28 October 2026 and published the proposed rates on 11 November 2026. The overview now gives them, labelled as announced, with the date they are due to take effect. It had been out of date since the announcement."
+    }
+  ],
   "statistical_revisions": []
 }
