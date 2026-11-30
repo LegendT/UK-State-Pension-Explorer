@@ -94,8 +94,8 @@
     },
     {
       "id": "reform-response",
-      "date": "2026-09-30",
-      "browser": "Chrome 154"
+      "date": "2026-11-30",
+      "browser": "Chrome 158, headless"
     },
     {
       "id": "ifs-rule-2030-illustration",
@@ -109,13 +109,13 @@
     },
     {
       "id": "hf-response",
-      "date": "2026-10-12",
-      "browser": "Chrome 154"
+      "date": "2026-11-30",
+      "browser": "Chrome 158, headless"
     },
     {
       "id": "kf-response",
-      "date": "2026-10-12",
-      "browser": "Chrome 154"
+      "date": "2026-11-30",
+      "browser": "Chrome 158, headless"
     },
     {
       "id": "ifs-saving-2034",

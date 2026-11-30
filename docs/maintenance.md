@@ -21,18 +21,18 @@ Each figure has a `next_review` trigger; the 51 that had none were filled on 2 O
 
 | Date | Source | Figures |
 | --- | --- | --- |
-| 22 October 2026 | DWP take-up estimates, financial year ending 2025 | `pension-credit-take-up`, `pension-credit-unclaimed`, `pension-credit-non-recipients` |
-| 28 October 2026 | Office for Budget Responsibility forecast, published with the Budget. The date is from the Office's forecast timetable, read on 5 October 2026 at obr.uk | The forecasts in table `sp-spending-series`, and any costing of the rule announced for April 2030: `saving-rule-2030-*` |
-| 27 November 2026 | ONS Household Costs Indices | `hci-*` |
+| 25 February 2027 | ONS Household Costs Indices, October to December 2026. The two five-year figures are worked out from Table 14 of the reference tables, since the bulletin may not state them | `hci-*` |
+| Spring 2027, date not yet announced | Office for Budget Responsibility forecast, and the Department for Work and Pensions' benefit expenditure and caseload tables that follow it: the tables for the forecast of 28 October 2026 were added on 24 November 2026 | The four figures with `source_id` `dwp-expenditure-2026`, table `sp-spending-series`, and any costing of the rule announced for April 2030: `saving-rule-2030-*`. The forecast of 28 October 2026 gave none |
 | Spring 2027 | Pensions Commission final report | Claims `pc-*` |
-| 2026 and by 2028 under the published terms; summer 2027 according to the Prime Minister's Office | Care commission report for England | The pensions and social care page, `/reform-options/social-care/` |
+| Summer 2027, under the terms as updated on 25 November 2026 | Care commission report for England | The pensions and social care page, `/reform-options/social-care/` |
 | March 2027 | DWP Pensioners' Incomes and Households Below Average Income | `income-*`, `low-income-*`, `material-deprivation`, table `income-fifths` |
 | July 2027 | OBR Fiscal risks and sustainability | `sp-share-gdp-*`, `tl-share-of-rise`, `saving-*-2075`, table `sp-longrun` |
 | 21 September 2027 | DWP benefits statistics | `sp-recipients`, `*-mean-weekly*` |
 | September 2027 | ONS earnings, May to July 2027, the figure for the increase due in April 2028 | `earnings-first-estimate-2026`, replaced by a figure for 2027 |
 | October 2027 | ONS prices, year to September 2027, and the revised earnings figure for May to July 2027 | `prices-year-to-sep-2026` and `earnings-first-estimate-2026`, each replaced by a figure for 2027 |
+| October 2027 | DWP take-up estimates, financial year ending 2026; GOV.UK announces the month only | `pension-credit-take-up`, `pension-credit-unclaimed`, `pension-credit-non-recipients` |
 
-For each: update the value, period, passage, table reference and `checked_date`. Keep the old value in `statistical_revisions` in the corrections log if a page reader could have relied on it.
+For each: update the value, period, passage, table reference and `checked_date`. When the new edition changes a value the site showed for the same period, an outturn revised or a forecast for the same year remade, keep the old value in `statistical_revisions` in the corrections log. A figure that moves to a new period is not a revision and is not logged: the page shows the period and its changed date (decision 145).
 
 Rechecking a source that has not changed updates `checked_date` only. It does not change a page's `modified` date.
 
@@ -43,11 +43,11 @@ Rechecking a source that has not changed updates `checked_date` only. It does no
 The note was written on 30 September 2026, after the announcement of 29 September 2026, corrected on 5 October 2026, and checked again on 8 October 2026, when the Department for Work and Pensions' factsheet and the two changes to the care commission's terms were added, and on 19 October 2026, when the new material of decision 110 was added and the status was unchanged. The first search missed an analysis the Department for Work and Pensions published with the announcement. Search GOV.UK publications as well as news, and the UK Parliament's list of Bills. Rewrite the note, the option card for the announced rule and the pensions and social care page when any of these is published:
 
 - a Bill or draft clauses for the change to the triple lock;
-- an updated version of the care commission's terms of reference, which GOV.UK said on 1 October 2026 would follow;
+- a further change to the care commission's terms of reference, last updated on 25 November 2026;
 - the adult social care workforce plan, promised on 30 September 2026 for the end of the year;
 - a technical note from the Department for Work and Pensions or the Treasury, above all one that gives the earnings measure, the starting point or the method behind the savings;
 - the next forecast from the Office for Budget Responsibility;
-- the report of the Casey commission: summer 2027 according to the Prime Minister's Office, 2026 and by 2028 under its published terms of reference;
+- the report of the Casey commission, due in summer 2027 under its terms of reference;
 - the final report of the Pensions Commission, due in spring 2027;
 - a statement from a party on its own site, to replace one that rests on a news report;
 - an official transcript of the Prime Minister's speech;
