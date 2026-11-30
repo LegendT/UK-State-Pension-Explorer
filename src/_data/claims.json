@@ -1818,5 +1818,15 @@
     "note": null,
     "checked_date": "2026-10-19",
     "review_status": "checked-with-ai-assistance"
+  },
+  "rates-2027-from": {
+    "kind": "fact",
+    "statement": "The rates for 2027/28 are due to take effect mainly from 12 April 2027.",
+    "source_id": "wms-uprating-2026-10-28",
+    "passage": "The new rates will apply in the tax year 2027-28 and will mainly come into effect from 12 April 2027",
+    "interpretation": false,
+    "note": null,
+    "checked_date": "2026-11-30",
+    "review_status": "checked-with-ai-assistance"
   }
 }

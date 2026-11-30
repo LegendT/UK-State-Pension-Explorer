@@ -25,7 +25,7 @@
     "inputs": [],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "nsp-full-52-weeks": {
     "label": "Full new State Pension over 52 weeks",
@@ -55,7 +55,7 @@
     ],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "bsp-full-weekly": {
     "label": "Full basic State Pension",
@@ -83,7 +83,7 @@
     "inputs": [],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "cpi-linked-uprating-2026": {
     "label": "Increase applied to protected payments, Additional State Pension and deferral increases",
@@ -111,7 +111,7 @@
     "inputs": [],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "nsp-min-qualifying-years": {
     "label": "Qualifying years needed for any new State Pension",
@@ -195,7 +195,7 @@
     "inputs": [],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "pension-credit-single": {
     "label": "Pension Credit standard minimum guarantee, single person",
@@ -223,7 +223,7 @@
     "inputs": [],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "pension-credit-couple": {
     "label": "Pension Credit standard minimum guarantee, couple",
@@ -251,7 +251,7 @@
     "inputs": [],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "pension-credit-take-up": {
     "label": "Pension Credit take-up",
@@ -447,7 +447,7 @@
     "inputs": [],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "attendance-allowance-higher": {
     "label": "Attendance Allowance, higher rate",
@@ -475,7 +475,7 @@
     "inputs": [],
     "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "When the rates for 2027/28 are confirmed, and again when the up-rating takes effect in April 2027. Check the date in the up-rating order."
+    "next_review": "When the rates announced for 2027/28 take effect, mainly from 12 April 2027 according to the written statement of 28 October 2026. Check the date in the up-rating order."
   },
   "winter-fuel-income-limit": {
     "label": "Income above which a Winter Fuel Payment is recovered",
@@ -3173,7 +3173,7 @@
     "approximate": true
   },
   "earnings-first-estimate-2026": {
-    "label": "Earnings growth, May to July 2026, first estimate",
+    "label": "Earnings growth, May to July 2026",
     "definition": "Growth in average total pay, including bonuses, in May to July 2026 compared with a year earlier.",
     "value": 3.9,
     "display": "percent",
@@ -3188,17 +3188,17 @@
     "price_basis": "cash",
     "gross_net": null,
     "frequency": null,
-    "source_id": "ons-awe-2026-09",
-    "table_reference": "Bulletin text; series KAC3.",
-    "passage": "Annual growth in total earnings (including bonuses) was 3.9% in May to July 2026",
+    "source_id": "ons-awe-2026-10",
+    "table_reference": "Bulletin text, section 3, Analysis of average weekly earnings, as the previous three-month period.",
+    "passage": "Annual growth in total earnings (including bonuses) was 3.7% in June to August 2026, down from 3.9% on the previous three-month period",
     "classification": "observed-statistic",
-    "provisional": true,
-    "qualifications": "An input, not a decision. In past years the decision has used the revised figure published in October. Prices for the year to September 2026 are due on 21 October 2026.",
+    "provisional": false,
+    "qualifications": "The figure the government used for the increase due in April 2027.",
     "formula": null,
     "inputs": [],
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "20 and 21 October 2026, when the revised earnings figure and the September prices figure are due."
+    "next_review": "When the figure for May to July 2027 is published, in September 2027."
   },
   "sp-rise-gdp-total": {
     "label": "Projected rise in State Pension spending over 50 years",
@@ -3623,5 +3623,117 @@
     "checked_date": "2026-10-19",
     "review_status": "checked-with-ai-assistance",
     "next_review": "When the Office for Budget Responsibility costs the change, or the Institute publishes newer work that replaces it."
+  },
+  "prices-year-to-sep-2026": {
+    "label": "Rise in prices, year to September 2026",
+    "definition": "The rise in the Consumer Prices Index in the 12 months to September 2026.",
+    "value": 3.5,
+    "display": "percent",
+    "unit": "per cent",
+    "range": null,
+    "population": "Households.",
+    "basis": "national average",
+    "geography": "United Kingdom.",
+    "period_label": "Year to September 2026",
+    "effective_from": null,
+    "effective_to": null,
+    "price_basis": "cash",
+    "gross_net": null,
+    "frequency": null,
+    "source_id": "ons-cpi-2026-09",
+    "table_reference": "Bulletin text, section 1, Main points.",
+    "passage": "The Consumer Prices Index (CPI) rose by 3.5% in the 12 months to September 2026",
+    "classification": "observed-statistic",
+    "provisional": false,
+    "qualifications": "The figure the government used for the benefits due to rise with prices in April 2027, Additional State Pension among them.",
+    "formula": null,
+    "inputs": [],
+    "checked_date": "2026-11-30",
+    "review_status": "checked-with-ai-assistance",
+    "next_review": "When the figure for September 2027 is published, in October 2027."
+  },
+  "nsp-full-weekly-2027": {
+    "label": "Full new State Pension, announced for 2027/28",
+    "definition": "The full weekly rate of the new State Pension, before any protected payment or extra pension from deferral.",
+    "value": 250.7,
+    "display": "money",
+    "unit": "pounds a week",
+    "range": null,
+    "population": "People who reached State Pension age on or after 6 April 2016 and have the National Insurance record needed for the full rate.",
+    "basis": "individual",
+    "geography": "Great Britain. Northern Ireland sets the same rate through its own order, which we did not read.",
+    "period_label": "2027/28",
+    "effective_from": "2027-04-12",
+    "effective_to": null,
+    "price_basis": "cash",
+    "gross_net": "Before tax",
+    "frequency": "weekly",
+    "source_id": "dwp-rates-2027-28",
+    "table_reference": "Row: New State Pension, full rate. Rates 2027 to 2028 column.",
+    "passage": null,
+    "classification": "announced-rate",
+    "provisional": false,
+    "qualifications": "Due to take effect from 12 April 2027, the date the written statement of 28 October 2026 gives for most rates; until then the 2026/27 rate is paid. A full rate, not everyone's payment. The amount a person gets depends on their National Insurance record. Some people get less. Some get more, because of a protected payment, Additional State Pension or deferral.",
+    "formula": null,
+    "inputs": [],
+    "checked_date": "2026-11-30",
+    "review_status": "checked-with-ai-assistance",
+    "next_review": "When the up-rating order is made, and when the rate takes effect in April 2027 and becomes the current rate."
+  },
+  "bsp-full-weekly-2027": {
+    "label": "Full basic State Pension, announced for 2027/28",
+    "definition": "The full weekly rate of the basic State Pension (Category A or B), before any Additional State Pension, Graduated Retirement Benefit or extra pension from deferral.",
+    "value": 192.1,
+    "display": "money",
+    "unit": "pounds a week",
+    "range": null,
+    "population": "People who reached State Pension age before 6 April 2016 and have the National Insurance record needed for the full rate.",
+    "basis": "individual",
+    "geography": "Great Britain. Northern Ireland sets the same rate through its own order, which we did not read.",
+    "period_label": "2027/28",
+    "effective_from": "2027-04-12",
+    "effective_to": null,
+    "price_basis": "cash",
+    "gross_net": "Before tax",
+    "frequency": "weekly",
+    "source_id": "dwp-rates-2027-28",
+    "table_reference": "Row: Old State Pension, Category A or B basic pension. Rates 2027 to 2028 column.",
+    "passage": null,
+    "classification": "announced-rate",
+    "provisional": false,
+    "qualifications": "Due to take effect from 12 April 2027, the date the written statement of 28 October 2026 gives for most rates; until then the 2026/27 rate is paid. A full rate, not everyone's payment. The amount a person gets depends on their National Insurance record. Some people get less. Some get more, because of a protected payment, Additional State Pension or deferral. Many people on the basic State Pension also get Additional State Pension, so the basic rate alone understates what they receive.",
+    "formula": null,
+    "inputs": [],
+    "checked_date": "2026-11-30",
+    "review_status": "checked-with-ai-assistance",
+    "next_review": "When the up-rating order is made, and when the rate takes effect in April 2027 and becomes the current rate."
+  },
+  "uprating-2027": {
+    "label": "Increase announced for the full basic and new State Pension, 2027/28",
+    "definition": "The percentage increase announced for the full rates of the basic and new State Pension from April 2027.",
+    "value": 3.9,
+    "display": "percent",
+    "unit": "per cent",
+    "range": null,
+    "population": "People who receive the basic or new State Pension.",
+    "basis": "individual",
+    "geography": "Great Britain.",
+    "period_label": "2027/28",
+    "effective_from": "2027-04-12",
+    "effective_to": null,
+    "price_basis": "cash",
+    "gross_net": null,
+    "frequency": null,
+    "source_id": "wms-uprating-2026-10-28",
+    "table_reference": "Second paragraph.",
+    "passage": "the basic and full rate of the new State Pensions will be increased by 3.9%, in line with the increase in average weekly earnings in the year to May-July 2026",
+    "classification": "announced-rate",
+    "provisional": false,
+    "qualifications": "For the full rates only: Additional State Pension and protected payments rise by 3.5%, in line with prices. The standard minimum guarantee in Pension Credit rises by the same 3.9%.",
+    "formula": null,
+    "inputs": [],
+    "checked_date": "2026-11-30",
+    "review_status": "checked-with-ai-assistance",
+    "next_review": "When the up-rating order is made, and when the increase takes effect in April 2027."
   }
 }

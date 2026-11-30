@@ -16,12 +16,7 @@
   },
   "next_year": {
     "tax_year": "2027/28",
-    "decided": false,
-    "earnings_first_estimate_tenths": 39,
-    "earnings_source": "Office for National Statistics, Average weekly earnings in Great Britain: September 2026, released 15 September 2026.",
-    "earnings_source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/averageweeklyearningsingreatbritain/september2026",
-    "prices_due": "2026-10-21",
-    "earnings_revision_due": "2026-10-20"
+    "decided": true
   },
   "years": [
     {
