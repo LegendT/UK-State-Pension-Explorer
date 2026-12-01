@@ -166,7 +166,7 @@
     "passage": "The National Insurance scheme is financed on a pay as you go basis with contribution rates set at a level broadly necessary to meet the expected benefits expenditure in that year",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "overseas-frozen": {
@@ -226,7 +226,7 @@
     "passage": "This must be after any housing costs such as rent and council tax net of any benefits provided to support these costs – and after any disability related expenditure.",
     "interpretation": false,
     "note": "Annex C, paragraph 49, on the minimum income guarantee. Paragraph 39 says the council should allow for necessary disability-related expenditure.",
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "council-tax-reduction": {
@@ -941,12 +941,12 @@
   },
   "casey-first-terms": {
     "kind": "enacted",
-    "statement": "The commission's published terms set two phases, the first reporting in 2026 and the second by 2028.",
+    "statement": "The commission's terms, as updated on 25 November 2026, set one report, in summer 2027, in place of the two phases first planned.",
     "source_id": "casey-tor",
-    "passage": "The commission will be undertaken in 2 phases with the final phase reporting back by 2028 to the Prime Minister. ... The purpose of the first phase of the commission is to set out the plan for how to implement a national care service, a government manifesto commitment. This should report in 2026.",
+    "passage": "The Prime Minister has agreed that Baroness Louise Casey will continue to chair the independent commission and it will now report back to the government in summer 2027. This brings forward and combines the work originally set out as 2 separate phases",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "casey-tor-summer-2027": {
@@ -956,7 +956,7 @@
     "passage": "Updated the terms of reference for the Independent Commission on Adult Social Care to reflect the commission's revised timetable, including its new reporting date of summer 2027.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "casey-tor-reinstated": {
@@ -966,17 +966,27 @@
     "passage": "Reinstated the original version of the terms of reference, with an updated version to follow in due course.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-11-30",
+    "review_status": "checked-with-ai-assistance"
+  },
+  "casey-tor-updated": {
+    "kind": "finding",
+    "statement": "The updated terms were published on 25 November 2026.",
+    "source_id": "casey-tor-history",
+    "passage": "Updated the terms of reference for the independent commission on adult social care to reflect the commission's revised timetable, including its new reporting date of summer 2027.",
+    "interpretation": false,
+    "note": "The date is from the page's list of updates, where this note is the entry of 25 November 2026. The entry of 1 October 2026 has the same words with capital letters.",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "casey-affordable": {
     "kind": "enacted",
-    "statement": "The terms require recommendations to be affordable within spending plans for this Parliament.",
+    "statement": "The terms ask the commission for options to fund the reforms fully and sustainably without any further borrowing.",
     "source_id": "casey-tor",
-    "passage": "The commission's recommendations must remain affordable, operating within the fiscal constraints of Spending Review settlements for the remainder of this Parliament.",
+    "passage": "The commission will set out how reforms could be introduced, and options for how they could be fully and sustainably funded without any further borrowing.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "casey-summer-2027": {
@@ -1356,7 +1366,7 @@
     "passage": "Reform UK will always protect our pensioners and maintain the triple lock",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "snp-response": {
@@ -1366,7 +1376,7 @@
     "passage": "I think it's a bad idea.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "plaid-response": {
@@ -1436,7 +1446,7 @@
     "passage": "While it's not yet clear what will be included in the state's offer under a new national care service, additional public investment will be needed to deliver a fairer and more universal system.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-12",
+    "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance"
   },
   "kf-response": {
