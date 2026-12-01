@@ -90,7 +90,7 @@
     "caption": "Projected State Pension spending as a share of the economy",
     "source_id": "obr-frs-2026",
     "table_reference": "Table 3.1: Baseline primary spending scenario, row: State pension.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "classification": "projection",
     "qualifications": "United Kingdom. A projection under stated assumptions, including that the triple lock continues. Not a forecast.",
     "columns": [
@@ -136,7 +136,7 @@
     "caption": "Median weekly income after housing costs, by fifth of the pensioner income distribution",
     "source_id": "dwp-pensioners-incomes-fye2025",
     "table_reference": "Data tables, Table 4.1.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "classification": "observed-statistic",
     "qualifications": "United Kingdom. An average of the three years 2022/23 to 2024/25, in 2024/25 prices. Net of Income Tax and Council Tax. Fifths are formed separately for couples and for single pensioners. A pensioner unit is a single pensioner or a couple, so the couple figures are for two people.",
     "columns": [
@@ -178,7 +178,7 @@
     "caption": "Average weekly spending of retired households, financial year ending 2025",
     "source_id": "ons-family-spending-fye2025",
     "table_reference": "Table A23: High level expenditure by household composition.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "classification": "observed-statistic",
     "qualifications": "United Kingdom. Means across all households in each group. Housing leaves out mortgage interest and Council Tax, which are in 'Other expenditure items'. Health and education are not published for these groups, except that no household of two adults mainly dependent on state pensions reported any spending on education. So the categories do not add up to the totals. Two-adult households are not always couples.",
     "columns": [
@@ -307,7 +307,7 @@
     "caption": "People aged 65 and over, by the total wealth of their household",
     "source_id": "ons-was-round8",
     "table_reference": "Total wealth tables, Table 2.11, row: 65+.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "classification": "observed-statistic",
     "qualifications": "Great Britain, April 2020 to March 2022. Accreditation of the survey is suspended. Wealth includes the home and private pensions. It does not include State Pension rights.",
     "columns": [
@@ -362,7 +362,7 @@
     "caption": "Who decides, and who is covered",
     "source_id": null,
     "table_reference": "Compiled by this site from the sources cited on this page.",
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "classification": "published-rule",
     "qualifications": "A summary by this site. The rows on social care rest on the sources cited under 'Social care now, nation by nation'. The rows on benefits rest on the sources cited on the State Pension page.",
     "columns": [
@@ -399,7 +399,7 @@
       [
         "The commission on adult social care and a National Care Service",
         "UK government, acting for England",
-        "England, for the commission. The announcement of the care service names no nation. News reports say England."
+        "England. The Budget of 28 October 2026 names England for the care service; the announcement of 29 September 2026 named no nation."
       ]
     ],
     "align": [

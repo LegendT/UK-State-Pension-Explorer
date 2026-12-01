@@ -6,7 +6,7 @@
     "passage": "a man born on or after 6 April 1951 ... a woman born on or after 6 April 1953",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "starting-amount": {
@@ -16,7 +16,7 @@
     "passage": "Your 'starting amount' could be less than, more than or equal to the full new State Pension.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "contracted-out": {
@@ -26,7 +26,7 @@
     "passage": "If you were contracted out, you will usually need more than 35 qualifying years to get the full rate of new State Pension.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ni-credits": {
@@ -36,7 +36,7 @@
     "passage": "Credits can help to fill gaps in your National Insurance record, to make sure you qualify for certain benefits including the State Pension.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-67": {
@@ -46,7 +46,7 @@
     "passage": "The State Pension age for men and women will now increase to 67 between 2026 and 2028.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-68": {
@@ -56,7 +56,7 @@
     "passage": "Under the Pensions Act 2007 the State Pension age for men and women will increase from 67 to 68 between 2044 and 2046.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-review": {
@@ -66,7 +66,7 @@
     "passage": "The government announced the launch of the third review of State Pension age in July 2025.",
     "interpretation": false,
     "note": "The absence of a report was checked on the GOV.UK collection page only.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "claim-not-automatic": {
@@ -76,7 +76,7 @@
     "passage": "You will not get your new State Pension automatically - you have to claim it.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "deferral-default": {
@@ -86,7 +86,7 @@
     "passage": "If you do not claim your State Pension at State Pension age, it automatically defers.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "protected-payment-cpi": {
@@ -96,7 +96,7 @@
     "passage": "If you have a protected payment, it increases each year in line with the CPI.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "deferral-increase-cpi": {
@@ -106,7 +106,7 @@
     "passage": "the extra amount you get because you deferred will usually increase each year based on the Consumer Price Index. It will not increase for some people who live abroad.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "taxable-paid-gross": {
@@ -116,7 +116,7 @@
     "passage": "Your State Pension is taxable income, but tax is not taken off before you get it.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "simple-assessment": {
@@ -126,7 +126,7 @@
     "passage": "If you go over your Personal Allowance and you have tax to pay on your State Pension, HMRC will send you a Simple Assessment tax bill.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-16",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "simple-assessment-2027": {
@@ -136,7 +136,7 @@
     "passage": "The government will ease the administrative burden for pensioners whose sole income is the basic or new State Pension without any increments so that they do not have to pay small amounts of tax via Simple Assessment from 2027-28",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "paid-four-weekly": {
@@ -146,7 +146,7 @@
     "passage": "The new State Pension is usually paid into your account every 4 weeks.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "paid-in-arrears": {
@@ -156,7 +156,7 @@
     "passage": "State pension is to be paid in arrears.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pay-as-you-go": {
@@ -176,7 +176,7 @@
     "passage": "countries that have a social security agreement with the UK (but you cannot get increases in Canada or New Zealand) ... You will not get yearly increases if you live outside these countries.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "overseas-return": {
@@ -186,7 +186,7 @@
     "passage": "Your pension will go up to the current rate if you return to live in the UK.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "housing-benefit": {
@@ -196,7 +196,7 @@
     "passage": "You've reached State Pension age If you're single you can make a new claim for Housing Benefit. … you and your partner have both reached State Pension age … you're in supported, sheltered or temporary housing",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pc-mixed-age": {
@@ -206,7 +206,7 @@
     "passage": "You'll be eligible if either: you and your partner have both reached State Pension age … one of you is getting Housing Benefit for people over State Pension age … You will stop getting Pension Credit if you start living with a partner who is under State Pension age.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "wfp-automatic": {
@@ -216,7 +216,7 @@
     "passage": "Most people get the Winter Fuel Payment automatically if they're eligible.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "care-means-test-allowances": {
@@ -236,7 +236,7 @@
     "passage": "each council runs its own scheme",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "council-tax-reduction-pensioners": {
@@ -246,7 +246,7 @@
     "passage": "the classes of pensioners described in paragraph 1 of Schedule 1 are classes of person prescribed",
     "interpretation": true,
     "note": "Regulation 11. The second half of the sentence is our reading of what that means for a pensioner.",
-    "checked_date": "2026-10-05",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ni-stops-at-spa": {
@@ -256,7 +256,7 @@
     "passage": "Most people stop paying National Insurance contributions after reaching State Pension age.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-definition": {
@@ -266,7 +266,7 @@
     "passage": "a government commitment to up-rate the basic and new State Pensions every year by the highest of earnings growth, inflation, or 2.5%",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-policy-not-law": {
@@ -276,7 +276,7 @@
     "passage": "The statutory minimum increase to the basic State Pension is the rise in earnings. The government has given a commitment to increase the basic State Pension in line with the Triple Lock",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "legal-earnings-floor": {
@@ -286,7 +286,7 @@
     "passage": "increases each of the amounts referred to in subsection (1) above by a percentage not less than the percentage by which the general level of earnings is greater at the end of the period",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "earnings-measure-discretion": {
@@ -296,7 +296,7 @@
     "passage": "the Secretary of State shall estimate the general level of earnings in such manner as he thinks fit",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rounding-power": {
@@ -306,7 +306,7 @@
     "passage": "adjust the amount of the increase so as to round the sum in question up or down to such extent as he thinks appropriate",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rounding-5p": {
@@ -316,7 +316,7 @@
     "passage": "The majority of new rates are rounded to the nearest 5p. This includes, for example, the standard (full) rates of Category A and Category B basic State Pension and the full rate of new State Pension.",
     "interpretation": false,
     "note": "The 2025 memorandum says 'rounded up to the nearest 5 pence', but the new State Pension that year was rounded down. Nearest-5p rounding reproduces every published full rate from 2010/11 to 2026/27.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "no-order-if-earnings-fall": {
@@ -326,7 +326,7 @@
     "passage": "prevents the Secretary of State from bringing forward an Up-rating Order if earnings growth is negative.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-announced-2010": {
@@ -336,7 +336,7 @@
     "passage": "restore the earnings link for the basic state pension from April 2011, with a 'triple guarantee' that pensions are raised by the higher of earnings, prices or 2.5%",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-cpi-measure-2010": {
@@ -346,7 +346,7 @@
     "passage": "CPI will be used as the measure of prices in the triple guarantee",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-2011-rpi": {
@@ -356,7 +356,7 @@
     "passage": "increased in line with the growth in the RPI for the 12 months to September 2010, which was 4.6%",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-2021-act": {
@@ -366,7 +366,7 @@
     "passage": "by such a percentage as the Secretary of State thinks fit",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-2022-act": {
@@ -376,7 +376,7 @@
     "passage": "not less than 2.5%",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-2026-decision": {
@@ -386,7 +386,7 @@
     "passage": "earnings over the relevant period (4.8%) is higher than ... the growth in prices (3.8%) and 2.5%",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "earnings-link-1980": {
@@ -396,7 +396,7 @@
     "passage": "the Secretary of State shall have regard only to prices",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "earnings-link-restored": {
@@ -406,7 +406,7 @@
     "passage": "The designated tax year ... is the tax year 2010-11",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-this-parliament": {
@@ -416,7 +416,7 @@
     "passage": "its commitment to the Triple Lock for the duration of this Parliament",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-ratchet": {
@@ -426,7 +426,7 @@
     "passage": "any year in which nominal pay growth falls below the rate of inflation or below 2.5% will lead to a permanent upwards ratchet in the State Pension's value relative to earnings",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-non-earnings-triggered": {
@@ -436,7 +436,7 @@
     "passage": "the non-earnings elements of the lock triggered in eight of the 13 years to date",
     "interpretation": false,
     "note": "The report does not list the years. The record on this site's history page gives a different count for some 13-year spans, depending on which years are counted and how April 2022 is treated.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "mis-not-poverty-line": {
@@ -446,7 +446,7 @@
     "passage": "MIS is relevant to the discussion of poverty, but it does not claim to be a poverty threshold.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "mis-excludes-disability": {
@@ -456,7 +456,7 @@
     "passage": "does not attempt to specify extra requirements for particular individuals and groups who may have additional needs, for example those resulting from living in a remote location or having a disability",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "mis-tenure-change": {
@@ -466,7 +466,7 @@
     "passage": "For the first time, MIS budgets for all household types now assume accommodation in the private rented sector.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "mis-basket-change": {
@@ -476,7 +476,7 @@
     "passage": "in 2026 changes in the basket of goods and services ... have generally had a greater impact on what has happened to budgets overall than inflation.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "mis-all-benefits-assumed": {
@@ -486,7 +486,7 @@
     "passage": "assume that people are receiving all the benefits to which they are entitled",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rls-after-tax": {
@@ -496,7 +496,7 @@
     "passage": "To meet these costs, you'll need enough income after tax. This means the income you need may be higher than the figures shown.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rls-housing-assumption": {
@@ -506,7 +506,7 @@
     "passage": "At both the moderate and comfortable living standards, groups have agreed that it remains a reasonable assumption that people at this level are entering retirement mortgage or rent free",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "fs-small-samples": {
@@ -516,7 +516,7 @@
     "passage": "While sample sizes increased in FYE 2025, they remain small, and users should be aware that estimates for lower-level expenditure categories in the underlying data are subject to greater uncertainty",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "hbai-owners": {
@@ -526,7 +526,7 @@
     "passage": "Over three-quarters of pensioners live in homes that are owned outright",
     "interpretation": true,
     "note": "The passage gives the share who own outright. The link to low income after housing costs is stated by the same publication in the sentence that follows it.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "disability-income-artefact": {
@@ -536,7 +536,7 @@
     "passage": "somewhat simplistic, adjusting income similarly for all people aged 14 and over in a household, regardless of whether the person is a child, working-age adult, pensioner, or disabled",
     "interpretation": true,
     "note": "The second half of the statement is this site's reading of the publisher's caution about its method.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-guarantee-1": {
@@ -546,7 +546,7 @@
     "passage": "There will be a government target level for the new state pension, expressed as a share of median full-time earnings. Increases in the state pension will in the long run keep pace with growth in economy-wide average earnings",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-guarantee-2": {
@@ -556,7 +556,7 @@
     "passage": "Both before and after the target level is reached, the state pension will continue to increase at least in line with inflation every year.",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-guarantee-3": {
@@ -566,7 +566,7 @@
     "passage": "The state pension will not be means-tested.",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-no-means-test-reason": {
@@ -576,7 +576,7 @@
     "passage": "The temptation of an apparently lower-cost means-tested approach should be resisted as it would disincentivise saving for many and therefore risk undermining the success of automatic enrolment.",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-explicit-goal": {
@@ -586,7 +586,7 @@
     "passage": "if the government wants a more generous state pension relative to average earnings then it would be better to set that as an explicit goal than to use the triple lock",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-not-immediately": {
@@ -596,7 +596,7 @@
     "passage": "under our guarantee the government would not have to move away from the triple lock immediately",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-range-2050": {
@@ -606,7 +606,7 @@
     "passage": "a reasonable range ... for the value of the new state pension in 2050 is between 31% and 37% of median full-time earnings",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-longevity": {
@@ -616,7 +616,7 @@
     "passage": "those with a higher life expectancy benefit relatively more from the triple lock, as they are more likely to be receiving a generously indexed state pension in their 90s and beyond",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "smoothed-link-definition": {
@@ -626,7 +626,7 @@
     "passage": "when average earnings growth is below the rate of inflation, the state pension should increase in line with inflation until the target level of the state pension is reached again",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rf-smoothed-recommendation": {
@@ -636,7 +636,7 @@
     "passage": "The best option would be a 'smoothed' earnings link, which tracks earnings growth but protects the value of the State Pension from temporary price shocks.",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rf-volatility": {
@@ -646,7 +646,7 @@
     "passage": "It is impossible to justify why our generosity to the older population should be a function of economic volatility.",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rf-income-level": {
@@ -656,7 +656,7 @@
     "passage": "When the first Pensions Commission was in place, the typical pensioner had a lower income than the typical non-pensioner, but that has not been the case since 2011-12",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-12",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rf-income-same-level": {
@@ -666,7 +666,7 @@
     "passage": "a typical pensioner household now has the same level of income as the typical working-age household",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-12",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rf-living-standards": {
@@ -676,7 +676,7 @@
     "passage": "Pensioners have seen three times as much living standards growth as non-pensioners over the last two decades",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rf-poverty-since-2011": {
@@ -686,7 +686,7 @@
     "passage": "since 2011-12, pensioner poverty has risen by 2.3 percentage points even with the triple lock in place",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-12",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tbi-proposal": {
@@ -696,7 +696,7 @@
     "passage": "Replace the triple lock after 2030 with a smoothed earnings link. The triple lock has become a long-run cost escalator.",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ppi-future-workers": {
@@ -706,7 +706,7 @@
     "passage": "the triple lock actually improves the State Pension even more for the current workforce than for current pensioners",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ppi-demographics": {
@@ -716,7 +716,7 @@
     "passage": "it also reflects demographic changes leading to more people being in receipt of State Pension. Projections suggest that the increase in State Pension costs related to demographic changes significantly outweigh the increase in costs resulting from the triple lock",
     "interpretation": false,
     "note": "The Office for Budget Responsibility's split of the projected rise, shown beside this claim on the yearly increase page from its own figure records, uses different dates and baselines.",
-    "checked_date": "2026-10-12",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ppi-reliance": {
@@ -726,7 +726,7 @@
     "passage": "Around 60% of pensioner households receive the majority of ... their income from the State, with State Pension making up 85% of that.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ageuk-largest-income": {
@@ -736,7 +736,7 @@
     "passage": "The State Pension is the largest single source of income for most pensioners.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ageuk-women": {
@@ -746,7 +746,7 @@
     "passage": "One in six pensioners live in relative poverty in the UK, and nearer to one in five women pensioners",
     "interpretation": false,
     "note": "Published in October 2023.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pc-firm-foundation": {
@@ -756,7 +756,7 @@
     "passage": "The existing contributory non-means-tested State Pension is the firm foundation for retirement saving for the vast majority of the population.",
     "interpretation": true,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pc-safety-net": {
@@ -766,7 +766,7 @@
     "passage": "A means-tested safety net will remain necessary but may need updating in light of rising numbers of pensioners renting privately.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pc-30-percent": {
@@ -776,7 +776,7 @@
     "passage": "the full rate of the new State Pension represented 30% of median earnings in 2025, up from 29% in 2016, almost achieving the 31% of median earnings envisaged by the first Commission",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pc-terms": {
@@ -786,7 +786,7 @@
     "passage": "the role of private pension provision and wider savings, building on the foundation of the State Pension, in delivering financial security in retirement",
     "interpretation": false,
     "note": "The statement that the words do not appear is a reading of the whole document.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pc-final-2027": {
@@ -796,7 +796,7 @@
     "passage": "Our final report is planned for Spring 2027.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "wp-savings-credit": {
@@ -806,7 +806,7 @@
     "passage": "However, the Savings Credit has increased the number of pensioners within the scope of means-testing.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "wp-above-means-test": {
@@ -816,7 +816,7 @@
     "passage": "The single-tier pension will be set at a rate that is above the basic level of means-tested support. As a result there will no longer be a need for a complex savings reward under single tier.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "wp-beveridge": {
@@ -826,7 +826,7 @@
     "passage": "Central to Beveridge's vision of a universal social insurance scheme was a basic non means-tested contributory retirement pension.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "australia-assets-test": {
@@ -845,18 +845,18 @@
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "A finding of absence. The search covered the Office for Budget Responsibility, the Institute for Fiscal Studies, the Pensions Policy Institute, the Resolution Foundation and news reports, on 29 September 2026.",
-    "checked_date": "2026-09-29",
+    "note": "A finding of absence. The search covered the Office for Budget Responsibility, the Institute for Fiscal Studies, the Pensions Policy Institute, the Resolution Foundation and news reports, on 29 September 2026. Searched again on 1 December 2026: the web, the four bodies' sites and think-tank proposals. The Institute for Fiscal Studies' Pensions Review recommends the pension is never means-tested. GB News reported a figure from Dan Neidle of Tax Policy Associates, that stopping the wealthiest 1% of retirees receiving the pension would raise over £1 billion, but he gives it to argue against means-testing, so it is not a costed proposal. The Intergenerational Foundation was reported as recommending modest means-testing, with no saving found.",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "no-costed-double-lock": {
     "kind": "not-found",
-    "statement": "We found no current official or research estimate, that we could open and check, of the saving from a double lock of prices or earnings.",
+    "statement": "We found no current research estimate, that we could open and check, of the saving from a double lock of prices or earnings.",
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "A finding of absence. An Institute for Fiscal Studies article on the subject could not be opened. A figure of £2.6 billion attributed to the Social Market Foundation was seen in a news report only.",
-    "checked_date": "2026-09-29",
+    "note": "A finding of absence. Searched on 29 September 2026: the Institute for Fiscal Studies, whose article \"Moving from a Triple to a Double Lock does little to long-run state pension affordability\" could not be opened then, and the Pensions Policy Institute's triple lock briefing of 29 May 2024, which discusses the double lock with no saving figure in the passages read. A figure of £2.6 billion attributed to the Social Market Foundation was seen in a news report only. The Institute's article was read on 1 December 2026 in Chrome through the Claude in Chrome extension, not by a person, at https://ifs.org.uk/articles/moving-triple-double-lock-does-little-long-run-state-pension-affordability: written on the Conservative manifesto of May 2017 and on the Office for Budget Responsibility's projections of that time, it says a double lock would leave spending in fifty years only 0.2% of national income lower, so it is not a current estimate. Searched again on 1 December 2026: the web, and the sites of the Institute for Fiscal Studies, the Resolution Foundation, the Pensions Policy Institute, the Office for Budget Responsibility, the Social Market Foundation and the Tony Blair Institute. The estimates found are all on old projections: the Institute's of 2017, the Pensions Policy Institute's of March 2018 (0.2% of GDP a year less by 2050), and the Social Market Foundation's blog of October 2019 (0.2% of GDP in 2067/68, from the Office for Budget Responsibility's projections of 2018). The Resolution Foundation's \"What a ratchet!\" of 10 June 2026 gives no figure for a double lock. The origin of the £2.6 billion was still not found: the Social Market Foundation's blog does not give it.",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "if-nic-proposal": {
@@ -866,7 +866,7 @@
     "passage": "At least £1.5 billion extra National Insurance revenue could be raised annually",
     "interpretation": true,
     "note": "The date and price basis of the estimate were not confirmed.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "double-lock-2017": {
@@ -876,7 +876,7 @@
     "passage": "we will keep our promise to maintain the Triple Lock until 2020, and when it expires we will introduce a new Double Lock, meaning that pensions will rise in line with the earnings that pay for them",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "obr-tl-assumed": {
@@ -886,7 +886,7 @@
     "passage": "assume it remains in place beyond this point in the absence of a firm policy alternative",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "labour-manifesto-tl": {
@@ -896,7 +896,7 @@
     "passage": "Labour will retain the triple lock",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "conservative-position": {
@@ -906,7 +906,7 @@
     "passage": "The Conservatives created the triple lock; we've always protected it and we stand by it.",
     "interpretation": false,
     "note": "Reported in a newspaper article of 19 September 2026, which dates the remark to September 2025. We found no party document.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "libdem-position": {
@@ -916,7 +916,7 @@
     "passage": "We support protecting the triple lock so that pensions always rise in line with inflation, wages or 2.5% – whichever is highest.",
     "interpretation": false,
     "note": "The page is undated.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "reform-position": {
@@ -925,8 +925,8 @@
     "source_id": "cityam-reform-2026-04",
     "passage": null,
     "interpretation": false,
-    "note": "Reported in a newspaper. We found no party document. No wording is quoted.",
-    "checked_date": "2026-09-29",
+    "note": "Reported in a newspaper. We found no party document from April 2026; Reform UK's own page of 29 September 2026 is claim reform-response. No wording is quoted.",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "care-cap-cancelled": {
@@ -936,7 +936,7 @@
     "passage": "So it will not be possible to take forward these charging reforms. This will save over £1bn by the end of next year.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "casey-first-terms": {
@@ -996,7 +996,7 @@
     "passage": "he would bring forward the date for Baroness Casey's commission to report back with a plan on how to deliver the National Care Service, accelerating this from 2028 to next summer",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "care-funded-principle": {
@@ -1006,7 +1006,7 @@
     "passage": "This service must be fully and sustainably funded",
     "interpretation": false,
     "note": "That no funding source is named is a reading of the whole announcement.",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "casey-panel": {
@@ -1016,7 +1016,7 @@
     "passage": "What is care? Who should receive it? And who should pay for what?",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "aa-scotland": {
@@ -1026,7 +1026,7 @@
     "passage": "You will need to apply for Pension Age Disability Payment instead of Attendance Allowance.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "aa-northern-ireland": {
@@ -1036,7 +1036,7 @@
     "passage": "To get Attendance Allowance you must: be habitually resident and in Northern Ireland … You can also call the Disability and Carers Service and ask to be sent a claim pack",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "hf-affordable": {
@@ -1066,7 +1066,7 @@
     "passage": "If you're a man you usually need: 30 qualifying years if you were born between 1945 and 1951 44 qualifying years if you were born before 1945 If you're a woman you usually need: 30 qualifying years if you were born between 1950 and 1953 39 qualifying years if were born before 1950",
     "interpretation": false,
     "note": "GOV.UK gives the bands by year of birth and by sex.",
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "tl-kept-to-2030": {
@@ -1076,7 +1076,7 @@
     "passage": "The current State Pension Triple Lock will be maintained until April 2030.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rule-2030": {
@@ -1086,7 +1086,7 @@
     "passage": "From April 2030, the adjusted Triple Lock will mean the State Pension continues to rise by 2.5% or inflation - whichever is higher – and by even more if that is required to maintain its value relative to earnings.",
     "interpretation": false,
     "note": "An announcement. The rule is not in law. The government has described it in outline, and has not published the measure of earnings or the exact test.",
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rule-2030-legislate": {
@@ -1096,7 +1096,7 @@
     "passage": "The Government will legislate for the change during this Parliament.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rule-2030-name": {
@@ -1106,7 +1106,7 @@
     "passage": "Savings under the adjusted Triple Lock will be used for a new National Care Service",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rule-2030-example": {
@@ -1116,7 +1116,7 @@
     "passage": "if the value of the State Pension is around a third of average earnings by 2030/31, as average earnings rise, the State Pension will rise in line with that too",
     "interpretation": false,
     "note": "An example in the announcement. It is not a published target.",
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "rule-2030-no-fall": {
@@ -1126,7 +1126,7 @@
     "passage": "Nobody's pension will ever go down.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ncs-next-parliament": {
@@ -1136,7 +1136,7 @@
     "passage": "A National Care Service will be established in the next Parliament, providing free personal care for older people, based on need rather than ability to pay.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ncs-personal-care": {
@@ -1146,7 +1146,7 @@
     "passage": "The new system will include personal care, helping with things like eating, bathing and using the toilet.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ncs-not-bed-board": {
@@ -1156,7 +1156,7 @@
     "passage": "The service will not cover bed and board, for which existing means-tested council contributions will remain.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ncs-phased": {
@@ -1166,7 +1166,7 @@
     "passage": "The new National Care Service will be introduced in phases, so its scope can grow as the savings increase from adjusting the Triple Lock, and as workforce and provider capacity are built up.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ncs-not-borrowing": {
@@ -1176,7 +1176,7 @@
     "passage": "It will be fully funded – and not through borrowing.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ncs-savings-used": {
@@ -1186,7 +1186,7 @@
     "passage": "Savings under the adjusted Triple Lock will be used for a new National Care Service, with Baroness Casey to recommend how and when it is built up.",
     "interpretation": false,
     "note": "A statement of intent. Nothing in law ties one budget to the other.",
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pm-speech-2030": {
@@ -1196,7 +1196,7 @@
     "passage": "The state pension will continue to rise every year at least by prices or 2.5%.",
     "interpretation": false,
     "note": "From the speech as published by the Labour Party. GOV.UK carries no transcript.",
-    "checked_date": "2026-10-05",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "pm-speech-income-tax": {
@@ -1206,7 +1206,7 @@
     "passage": "I can also confirm today our commitment to ensure that the low-income pensioners won't be dragged into paying income tax in this Parliament.",
     "interpretation": false,
     "note": "From the speech as published by the Labour Party. GOV.UK carries no transcript. The GOV.UK news story of 29 September 2026 does not mention Income Tax.",
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-rule-2030-mechanism": {
@@ -1296,7 +1296,7 @@
     "passage": "recycling the savings into social care is especially good news for vulnerable pensioners",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ncs-england-reported": {
@@ -1306,7 +1306,7 @@
     "passage": "creating a NHS-style care service in England",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "wales-funding-reported": {
@@ -1316,7 +1316,7 @@
     "passage": "The right proportion of that funding will come to Wales, it will then be up to the government of the day to implement a new national care service.",
     "interpretation": false,
     "note": "Reported from a television interview. We found no government document that says it.",
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "minister-more-funding": {
@@ -1326,7 +1326,7 @@
     "passage": "could require additional funding",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "conservative-response": {
@@ -1336,7 +1336,7 @@
     "passage": "it won't generate enough savings to fund a nationalised care system for another two decades",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "conservative-response-next-day": {
@@ -1346,7 +1346,7 @@
     "passage": "Our current policies are in our draft manifesto. The triple lock is our policy and in our draft manifesto.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-05",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "libdem-response": {
@@ -1356,7 +1356,7 @@
     "passage": "cannot wait until after another election and it can't be funded from the pockets of our poorest pensioners",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-05",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "reform-response": {
@@ -1386,7 +1386,7 @@
     "passage": "there is clear common ground between Andy Burnham's plans for England and what the Plaid Cymru Welsh Government is already delivering in Wales",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "green-response": {
@@ -1396,7 +1396,7 @@
     "passage": "half measures, reannouncements and tinkering",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "unite-response": {
@@ -1406,7 +1406,7 @@
     "passage": "Going to the well of pensioners before going for the super rich is wrong.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "yougov-rule-2030": {
@@ -1416,7 +1416,7 @@
     "passage": "Connecting the triple lock change with contributing funding to a National Care Service increases support – but not by much, at 48%, while the number opposed remains largely the same at 28%",
     "interpretation": false,
     "note": "The 25% who did not know is from the chart data published with the article.",
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "yougov-question": {
@@ -1426,7 +1426,7 @@
     "passage": "Andy Burnham has announced he plans to change the triple lock in 2030 so that pensions only increase by whatever is highest out of inflation or 2.5%.",
     "interpretation": true,
     "note": "The second sentence compares the question with the GOV.UK news story of 29 September 2026.",
-    "checked_date": "2026-10-01",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ageuk-response": {
@@ -1436,7 +1436,7 @@
     "passage": "we postpone judgment on the overall impact of their proposed reform until we can scrutinise the detail",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-05",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "hf-response": {
@@ -1466,7 +1466,7 @@
     "passage": "Savings estimates are produced by comparing long-run projected State Pension expenditure under the adjusted Triple Lock uprating mechanism with expenditure under the current Triple Lock.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-05",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "dwp-2030-caution": {
@@ -1476,7 +1476,7 @@
     "passage": "These savings should not be used to then derive further point estimates for savings in an individual year and should instead be relied on for long-term estimates.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "dwp-2030-coverage": {
@@ -1486,7 +1486,7 @@
     "passage": "From April 2030, the bSP and the full rate of the nSP will rise each year by the highest of:",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "dwp-triple-lock-coverage-now": {
@@ -1496,7 +1496,7 @@
     "passage": "The Triple Lock means the basic State Pension (bSP) and the full rate of the new State Pension (nSP) increase by the highest of:",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "dwp-2030-other-parts": {
@@ -1506,7 +1506,7 @@
     "passage": "Components of the pre-2016 State Pension that are not covered by the Triple Lock are assumed to continue to be uprated by CPI.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "dwp-2030-poverty": {
@@ -1516,7 +1516,7 @@
     "passage": "relative pensioner poverty after housing costs under the adjusted Triple Lock is projected to fall from around 14% in 2024 to 2025 to around 8% in 2049 to 2050.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "dwp-2030-poverty-conditional": {
@@ -1526,7 +1526,7 @@
     "passage": "Results are projections conditional on the assumptions used, rather than predictions of future poverty rates.",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "dwp-2030-poverty-not-effect": {
@@ -1536,7 +1536,7 @@
     "passage": "Chart 1: Projected changes in pensioner relative poverty after housing costs compared to 2024 to 2025",
     "interpretation": true,
     "note": "Our reading of the chart's title and the method, which compares incomes with a poverty line, not with the triple lock.",
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "no-rule-2030-detail": {
@@ -1551,12 +1551,22 @@
   },
   "no-rule-2030-distribution": {
     "kind": "not-found",
-    "statement": "We found no published analysis of who would gain and who would lose from the pension change and the care service together.",
+    "statement": "The government has published no analysis of who would gain and who would lose from the pension change and the care service together.",
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "Searched on 30 September 2026: GOV.UK, the Institute for Fiscal Studies and the Resolution Foundation. Both bodies give totals, not effects on groups of people.",
-    "checked_date": "2026-09-30",
+    "note": "Searched on 30 September 2026: GOV.UK, the Institute for Fiscal Studies and the Resolution Foundation. Both bodies give totals, not effects on groups of people. Searched again on 1 December 2026: the web; GOV.UK, where the Treasury's distributional analysis of the Budget of 28 October 2026 runs to 2027-28 only; the Resolution Foundation's analysis of that Budget, which says the change alters no spending within the forecast period; and the Intergenerational Foundation, which gives totals only. Until 1 December 2026 this claim said we found no published analysis at all; one by Verdant, of 6 October 2026, is claim verdant-gains-2047.",
+    "checked_date": "2026-12-01",
+    "review_status": "checked-with-ai-assistance"
+  },
+  "verdant-gains-2047": {
+    "kind": "finding",
+    "statement": "An economist at Verdant, James Meadway, modelled the year 2047 by wealth among pensioners. The pension change alone would leave every group with less income than the old triple lock, the least wealthy losing most. With free personal care that also reaches people whose care needs are not now met, most pensioners would gain, those with least wealth the most.",
+    "source_id": "verdant-2026-10-06",
+    "passage": "It has to significantly expand access to overcome losses at the poorer end of the pensioner population.",
+    "interpretation": false,
+    "note": "One economist's blog post, not peer-reviewed, and one modelled year: 2047, which it takes as the year the savings fully pay for free personal care, with today's pensioner population and care needs from the English Longitudinal Study of Ageing. The gains and losses are read from its chart, by the assistant in Chrome through the Claude in Chrome extension on 1 December 2026: about 4% of income lost by the least wealthy and 1% by the wealthiest from the pension change alone; with care that reaches unmet need, a gain of up to about 2% near the least wealthy, under 1% through the middle, and a small loss for the very wealthiest.",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "no-ncs-nations": {
@@ -1575,8 +1585,8 @@
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "Searched on 30 September 2026: the GOV.UK news story and news reports. Reports give figures without naming a source.",
-    "checked_date": "2026-09-30",
+    "note": "Searched on 30 September 2026: the GOV.UK news story and news reports. Reports give figures without naming a source. Searched again on 1 December 2026: the Budget of 28 October 2026, whose paragraph 5.24 says the change will help build the service and gives no cost; GOV.UK since 29 September 2026; the care minister's speech of 12 November 2026; and the written questions naming the National Care Service since 29 September 2026, through Parliament's public interface. The Department of Health and Social Care answered on 26 October 2026 (question 35877) that no decisions have been made on the funding of the National Care Service in England.",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "no-rule-2030-pension-credit": {
@@ -1585,8 +1595,8 @@
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "Searched on 30 September 2026: the GOV.UK news story, the speech as printed, and the two Institute for Fiscal Studies pieces. Searched again on 8 October 2026: the department's analysis and its factsheet of 6 October 2026.",
-    "checked_date": "2026-10-08",
+    "note": "Searched on 30 September 2026: the GOV.UK news story, the speech as printed, and the two Institute for Fiscal Studies pieces. Searched again on 8 October 2026: the department's analysis and its factsheet of 6 October 2026. Searched again on 1 December 2026: the department's analysis, unchanged since 6 October 2026 and silent on Pension Credit; the Budget of 28 October 2026; and the written questions since 29 September 2026 naming both Pension Credit and the triple lock, through Parliament's public interface. Asked how many pensioners would become eligible for Pension Credit by 2040 because of the change, the Department for Work and Pensions answered on 21 October 2026 (question 34755) with no estimate: the number will depend on a wide range of factors.",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-rule-2030-illustration": {
@@ -1616,7 +1626,7 @@
     "passage": "the state pension will become a double lock",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ncs-home-deferred": {
@@ -1626,7 +1636,7 @@
     "passage": "Councils will continue to exclude the value of a home from financial assessments where a partner or dependent relative lives there, and deferred payment agreements will remain available",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-born-before-1960": {
@@ -1636,7 +1646,7 @@
     "passage": "6 October 1954 – 5 April 1960",
     "interpretation": true,
     "note": "Our reading of the timetable. People born on 5 April 1960 reached 66 on 5 April 2026.",
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-born-1960-61": {
@@ -1646,7 +1656,7 @@
     "passage": "people born between 6 April 1960 and 5 March 1961 will reach their State Pension age at 66 years and the specified number of months",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-born-1961-77": {
@@ -1656,7 +1666,7 @@
     "passage": "6 March 1961 – 5 April 1977",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-born-1977-78": {
@@ -1666,7 +1676,7 @@
     "passage": "6 April 1977 – 5 May 1977",
     "interpretation": false,
     "note": "Table 5 of the timetable gives the date for each month of birth.",
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-born-from-1978": {
@@ -1676,7 +1686,7 @@
     "passage": "6 April 1978 onwards",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "spa-68-review": {
@@ -1686,7 +1696,7 @@
     "passage": "the timetable for the increase in the State Pension age from 67 to 68 could change as a result of the review",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "allowance-frozen-2031": {
@@ -1696,7 +1706,7 @@
     "passage": "In subsection (2) (which specifies the personal allowance in section 35(1) of ITA 2007 as £12,570 for tax years up to 2027-28), for \"and 2027-28\" substitute \", 2027-28, 2028-29, 2029-30 and 2030-31\"",
     "interpretation": false,
     "note": "Section 5 of the Finance Act 2021 had fixed the allowance up to the tax year 2027 to 2028. Section 10 of the Finance Act 2026 adds the three tax years to 2030 to 2031. The tax year 2030 to 2031 ends on 5 April 2031.",
-    "checked_date": "2026-10-13",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "voluntary-not-always": {
@@ -1706,7 +1716,7 @@
     "passage": "Voluntary contributions do not always increase your State Pension, for example if you were contracted out ... If you're below State Pension age, check your State Pension forecast to find out if you'll benefit from paying voluntary contributions ... If you've reached State Pension age, contact the Pension Service to find out if you'll benefit from voluntary contributions",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-13",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "voluntary-abroad-2026": {
@@ -1716,7 +1726,7 @@
     "passage": "If you're paying for the 2026 to 2027 tax year onwards ... You cannot pay voluntary Class 2 National Insurance contributions for time abroad. You can apply to pay Class 3 contributions for time spent abroad after 5 April 2026 if you have either: ... previously lived in the UK for 10 years in a row ... paid 10 years of qualifying National Insurance contributions in total ... paid for other periods abroad National Insurance credits ... If you applied before 6 April 2026 ... using the previous rules (that ended on 5 April 2026). These required 3 years of continuous UK residency or National Insurance contributions rather than 10 years ... £3.65 a week for Class 2 ... £18.40 a week for Class 3",
     "interpretation": false,
     "note": null,
-    "checked_date": "2026-10-13",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-saving-2034": {

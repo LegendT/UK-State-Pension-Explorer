@@ -612,11 +612,11 @@
     "publisher": "City AM",
     "title": "Farage blasted for pledge to keep 'unsustainable' triple lock pension",
     "url": "https://www.cityam.com/farage-slammed-over-pledge-to-keep-unsustainable-triple-lock-pension/",
-    "published_date": null,
+    "published_date": "2026-04-02",
     "updated_date": null,
     "checked_date": "2026-09-29",
     "licence": "Copyright of the publisher. Short quotation only.",
-    "note": "A news report of a press conference held on 2 April 2026. The date of the article was not recorded. We found no party document."
+    "note": "A news report of a press conference held on 2 April 2026. We found no party document."
   },
   "telegraph-yahoo-2026-09-19": {
     "publisher": "The Telegraph, published by Yahoo News",
@@ -1208,5 +1208,15 @@
     "checked_date": "2026-12-01",
     "licence": "Open Government Licence v3.0",
     "note": "The forecast published with the Budget of 28 October 2026. It gives no costing of the rule announced for April 2030."
+  },
+  "verdant-2026-10-06": {
+    "publisher": "Verdant",
+    "title": "Can changing the triple lock pay for care, and who gains if it does?",
+    "url": "https://www.verdantthinking.org/blogs/can-changing-the-triple-lock-pay-for-care-and-who-gains-if-it-does",
+    "published_date": "2026-10-06",
+    "updated_date": null,
+    "checked_date": "2026-12-01",
+    "licence": "Copyright of the publisher. Short quotation only.",
+    "note": "By James Meadway, a co-director of Verdant. The page shows 6 Oct; the year is from its structured data. A blog post with modelling and policy recommendations, not peer-reviewed."
   }
 }
