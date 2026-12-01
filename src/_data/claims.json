@@ -786,7 +786,7 @@
     "passage": "the role of private pension provision and wider savings, building on the foundation of the State Pension, in delivering financial security in retirement",
     "interpretation": false,
     "note": "The statement that the words do not appear is a reading of the whole document.",
-    "checked_date": "2026-12-01",
+    "checked_date": "2026-09-29",
     "review_status": "checked-with-ai-assistance"
   },
   "pc-final-2027": {
@@ -925,7 +925,7 @@
     "source_id": "cityam-reform-2026-04",
     "passage": null,
     "interpretation": false,
-    "note": "Reported in a newspaper. We found no party document from April 2026; Reform UK's own page of 29 September 2026 is claim reform-response. No wording is quoted.",
+    "note": "Reported in a newspaper. We found no party document from April 2026; Reform UK's own page of 29 September 2026 is cited on the pensions and social care page. No wording is quoted.",
     "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
@@ -1196,7 +1196,7 @@
     "passage": "The state pension will continue to rise every year at least by prices or 2.5%.",
     "interpretation": false,
     "note": "From the speech as published by the Labour Party. GOV.UK carries no transcript.",
-    "checked_date": "2026-12-01",
+    "checked_date": "2026-10-05",
     "review_status": "checked-with-ai-assistance"
   },
   "pm-speech-income-tax": {
@@ -1206,7 +1206,7 @@
     "passage": "I can also confirm today our commitment to ensure that the low-income pensioners won't be dragged into paying income tax in this Parliament.",
     "interpretation": false,
     "note": "From the speech as published by the Labour Party. GOV.UK carries no transcript. The GOV.UK news story of 29 September 2026 does not mention Income Tax.",
-    "checked_date": "2026-12-01",
+    "checked_date": "2026-10-01",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-rule-2030-mechanism": {
@@ -1551,20 +1551,20 @@
   },
   "no-rule-2030-distribution": {
     "kind": "not-found",
-    "statement": "The government has published no analysis of who would gain and who would lose from the pension change and the care service together.",
+    "statement": "We found no analysis published by the government of who would gain and who would lose from the pension change and the care service together.",
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "Searched on 30 September 2026: GOV.UK, the Institute for Fiscal Studies and the Resolution Foundation. Both bodies give totals, not effects on groups of people. Searched again on 1 December 2026: the web; GOV.UK, where the Treasury's distributional analysis of the Budget of 28 October 2026 runs to 2027-28 only; the Resolution Foundation's analysis of that Budget, which says the change alters no spending within the forecast period; and the Intergenerational Foundation, which gives totals only. Until 1 December 2026 this claim said we found no published analysis at all; one by Verdant, of 6 October 2026, is claim verdant-gains-2047.",
+    "note": "Searched on 30 September 2026: GOV.UK, the Institute for Fiscal Studies and the Resolution Foundation. Both bodies give totals, not effects on groups of people. Searched again on 1 December 2026: the web; GOV.UK, where the Treasury's distributional analysis of the Budget of 28 October 2026 runs to 2027-28 only; the Resolution Foundation's analysis of that Budget, which says the change alters no spending within the forecast period; and the Intergenerational Foundation, which gives totals only. Until 1 December 2026 this claim said we found no published analysis at all; Verdant's analysis of 6 October 2026 is given on the pensions and social care page.",
     "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "verdant-gains-2047": {
     "kind": "finding",
-    "statement": "An economist at Verdant, James Meadway, modelled the year 2047 by wealth among pensioners. The pension change alone would leave every group with less income than the old triple lock, the least wealthy losing most. With free personal care that also reaches people whose care needs are not now met, most pensioners would gain, those with least wealth the most.",
+    "statement": "An economist at Verdant, James Meadway, modelled the year 2047 by wealth among pensioners. The pension change alone would leave every group with less income than the old triple lock, the least wealthy losing most. With free personal care that also reaches people whose care needs are not now met, most pensioners would gain, with the largest gains near the least wealthy.",
     "source_id": "verdant-2026-10-06",
     "passage": "It has to significantly expand access to overcome losses at the poorer end of the pensioner population.",
-    "interpretation": false,
+    "interpretation": true,
     "note": "One economist's blog post, not peer-reviewed, and one modelled year: 2047, which it takes as the year the savings fully pay for free personal care, with today's pensioner population and care needs from the English Longitudinal Study of Ageing. The gains and losses are read from its chart, by the assistant in Chrome through the Claude in Chrome extension on 1 December 2026: about 4% of income lost by the least wealthy and 1% by the wealthiest from the pension change alone; with care that reaches unmet need, a gain of up to about 2% near the least wealthy, under 1% through the middle, and a small loss for the very wealthiest.",
     "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
@@ -1585,7 +1585,7 @@
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "Searched on 30 September 2026: the GOV.UK news story and news reports. Reports give figures without naming a source. Searched again on 1 December 2026: the Budget of 28 October 2026, whose paragraph 5.24 says the change will help build the service and gives no cost; GOV.UK since 29 September 2026; the care minister's speech of 12 November 2026; and the written questions naming the National Care Service since 29 September 2026, through Parliament's public interface. The Department of Health and Social Care answered on 26 October 2026 (question 35877) that no decisions have been made on the funding of the National Care Service in England.",
+    "note": "Searched on 30 September 2026: the GOV.UK news story and news reports. Reports give figures without naming a source. Searched again on 1 December 2026: the Budget of 28 October 2026, whose paragraph 5.24 says the change will help build the service and gives no cost; GOV.UK since 29 September 2026; the care minister's speech of 12 November 2026; and the written questions naming the National Care Service since 29 September 2026, through Parliament's public interface. The Department of Health and Social Care answered on 26 October 2026 (question 35877): \"No decisions have been made on the funding of the National Care Service in England.\"",
     "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
@@ -1595,7 +1595,7 @@
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "Searched on 30 September 2026: the GOV.UK news story, the speech as printed, and the two Institute for Fiscal Studies pieces. Searched again on 8 October 2026: the department's analysis and its factsheet of 6 October 2026. Searched again on 1 December 2026: the department's analysis, unchanged since 6 October 2026 and silent on Pension Credit; the Budget of 28 October 2026; and the written questions since 29 September 2026 naming both Pension Credit and the triple lock, through Parliament's public interface. Asked how many pensioners would become eligible for Pension Credit by 2040 because of the change, the Department for Work and Pensions answered on 21 October 2026 (question 34755) with no estimate: the number will depend on a wide range of factors.",
+    "note": "Searched on 30 September 2026: the GOV.UK news story, the speech as printed, and the two Institute for Fiscal Studies pieces. Searched again on 8 October 2026: the department's analysis and its factsheet of 6 October 2026. Searched again on 1 December 2026: the department's analysis, unchanged since 6 October 2026 and silent on Pension Credit; the Budget of 28 October 2026; and the written questions since 29 September 2026 naming both Pension Credit and the triple lock, through Parliament's public interface. Asked how many pensioners would become eligible for Pension Credit by 2040 because of the change, the Department for Work and Pensions answered on 21 October 2026 (question 34755) with no estimate: the number \"will depend on a wide range of factors\".",
     "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
