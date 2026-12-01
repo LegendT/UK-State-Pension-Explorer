@@ -29,7 +29,7 @@ permalink: /reform-options/costs/
 <p>The State Pension is the largest of the benefits paid to pensioners. Spending on it is forecast to rise each year.</p>
 
 <ul class="cards cards--three">
-  <li>{{ m.stat("sp-spend-2024-25" | figure, "Outturn: the final figures for a year that has ended. The table below also has 2025/26.") }}</li>
+  <li>{{ m.stat("sp-spend-2025-26" | figure, "Outturn: the final figures for a year that has ended.") }}</li>
   <li>{{ m.stat("sp-spend-2026-27" | figure) }}</li>
   <li>{{ m.stat("sp-share-gdp-2025-26" | figure, "The size of the bill compared with gross domestic product (GDP), the value of what the whole economy produces.") }}</li>
 </ul>
@@ -37,8 +37,8 @@ permalink: /reform-options/costs/
 {{ m.dataTable("sp-spending-series") }}
 
 {% call m.note("State Pension spending is not all spending on older people", 3, "state-pension-spending-is-not-all-spending-on-older-people") %}
-<p>DWP spent {{ m.f("pensioner-benefits-2024-25") }} in 2024/25 on all benefits for pensioners, of which the State Pension was {{ m.f("sp-spend-2024-25") }}. {{ m.ref(("sp-spend-2024-25" | figure).source) }} Neither figure includes the NHS or social care.</p>
-<p>Official sources give slightly different figures for the same year. The DWP tables give {{ "sp-spend-2024-25" | fig }}, as above. The account of the National Insurance Fund gives {{ m.f("nif-state-pension-2024-25") }}, on a cash basis. {{ m.ref(("nif-state-pension-2024-25" | figure).source) }} They differ in accounting basis and coverage. This site uses the DWP tables for spending and says so each time.</p>
+<p>DWP spent {{ m.f("pensioner-benefits-2025-26") }} in 2025/26 on all benefits for pensioners, of which the State Pension was {{ m.f("sp-spend-2025-26") }}. {{ m.ref(("sp-spend-2025-26" | figure).source) }} Neither figure includes the NHS or social care.</p>
+<p>Official sources give slightly different figures for the same year. The DWP tables give {{ "sp-spend-2025-26" | fig }}, as above. The account of the National Insurance Fund gives {{ m.f("nif-state-pension-2025-26") }}, on a cash basis. {{ m.ref(("nif-state-pension-2025-26" | figure).source) }} They differ in accounting basis and coverage. This site uses the DWP tables for spending and says so each time.</p>
 {% endcall %}
 
 <h3 id="projection">The long-term projection: the triple lock and an older population drive the rise</h3>
@@ -136,6 +136,8 @@ permalink: /reform-options/costs/
 
 <p>The table gives the government's two estimates in cash, the money of each year, and the Institute for Fiscal Studies' restatement of the first in today's terms. In the prices of 2025 to 2026 the government's are {{ m.f("saving-rule-2030-2040-real") }} for {{ ("saving-rule-2030-2040-real" | figure).period_label }} and {{ m.f("saving-rule-2030-2050-real") }} for {{ ("saving-rule-2030-2050-real" | figure).period_label }}.</p>
 {{ m.sourceNote("saving-rule-2030-2050-real" | figure) }}
+
+<p>{{ ("obr-rule-2030-forecast" | claim).statement }} {{ m.c("obr-rule-2030-forecast") }}</p>
 
 <p>{{ ("ifs-savings-small-early" | claim).statement }} {{ m.c("ifs-savings-small-early") }} To show the scale, the Institute looks back. If the announced rule had applied since 2011, spending in 2026-27 would be {{ m.f("rule-2030-counterfactual-ifs-2026") }} lower. That is a look back, not a forecast.</p>
 {{ m.sourceNote("rule-2030-counterfactual-ifs-2026" | figure) }}

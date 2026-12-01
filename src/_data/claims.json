@@ -162,7 +162,7 @@
   "pay-as-you-go": {
     "kind": "finding",
     "statement": "National Insurance is run on a pay-as-you-go basis: contributions paid this year meet the cost of benefits paid this year.",
-    "source_id": "nif-account-2024-25",
+    "source_id": "nif-account-2025-26",
     "passage": "The National Insurance scheme is financed on a pay as you go basis with contribution rates set at a level broadly necessary to meet the expected benefits expenditure in that year",
     "interpretation": false,
     "note": null,
@@ -1545,8 +1545,8 @@
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "Searched on 5 October 2026: GOV.UK, the announcement, the Department for Work and Pensions' analysis of 29 September 2026, and the UK Parliament's list of Bills. A search on 30 September 2026 missed that analysis. Searched again on 8 October 2026: GOV.UK publications and news since 5 October 2026 for \"triple lock\", \"national care service\", \"state pension uprating\" and \"adult social care commission\", which found only the department's factsheet of 6 October 2026; and the UK Parliament's list of Bills for \"triple lock\", \"state pension\", \"pension\" and \"uprating\". Searched again on 19 October 2026: GOV.UK for \"triple lock\" from the Department for Work and Pensions, the Treasury and the Prime Minister's Office, and for \"national care service\", which found nothing newer than the department's analysis updated on 6 October 2026 and the care commission's terms of 1 October 2026, both already recorded; and the UK Parliament's list of Bills for \"pension\", where the newest entry is unrelated.",
-    "checked_date": "2026-10-19",
+    "note": "Searched on 5 October 2026: GOV.UK, the announcement, the Department for Work and Pensions' analysis of 29 September 2026, and the UK Parliament's list of Bills. A search on 30 September 2026 missed that analysis. Searched again on 8 October 2026: GOV.UK publications and news since 5 October 2026 for \"triple lock\", \"national care service\", \"state pension uprating\" and \"adult social care commission\", which found only the department's factsheet of 6 October 2026; and the UK Parliament's list of Bills for \"triple lock\", \"state pension\", \"pension\" and \"uprating\". Searched again on 19 October 2026: GOV.UK for \"triple lock\" from the Department for Work and Pensions, the Treasury and the Prime Minister's Office, and for \"national care service\", which found nothing newer than the department's analysis updated on 6 October 2026 and the care commission's terms of 1 October 2026, both already recorded; and the UK Parliament's list of Bills for \"pension\", where the newest entry is unrelated. Searched again on 1 December 2026: the UK Parliament's list of Bills, through its public interface, for \"triple lock\", \"uprating\", \"state pension\", \"pension\" and \"care service\", which found no Bill for the change; GOV.UK since 6 October 2026 for \"triple lock\", \"state pension uprating\", \"national care service\" and \"adult social care workforce plan\", which found no workforce plan and no technical note, and showed three things not read for this note: a minister's speech of 12 November 2026 on a national care service, the report \"From a Welfare State to a Working State\" of 26 November 2026, and the Pension Tax Allowance documents of 28 October 2026; and the department's analysis page, unchanged since 6 October 2026. The Budget of 28 October 2026 gives the starting point, April 2029, and names no measure of earnings.",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "no-rule-2030-distribution": {
@@ -1561,12 +1561,12 @@
   },
   "no-ncs-nations": {
     "kind": "not-found",
-    "statement": "The government's announcement does not say which nations the care service covers, or how pensioners in the other nations would be treated.",
+    "statement": "Neither the government's announcement nor the Budget's paragraphs on the pension and the care service say how pensioners in Scotland, Wales and Northern Ireland would be treated.",
     "source_id": null,
     "passage": null,
     "interpretation": false,
-    "note": "A reading of the whole GOV.UK news story of 29 September 2026. News reports say the service is for England, and one reports a minister saying money would go to Wales.",
-    "checked_date": "2026-09-30",
+    "note": "The GOV.UK news story of 29 September 2026 names no nation. In the Budget document of 28 October 2026, the paragraphs that mention the triple lock, the State Pension or the care service name England and no other nation: read on 1 December 2026. The rest of the document was not read. News reports said the service was for England, and one reports a minister saying money would go to Wales.",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
   "no-ncs-cost": {
@@ -1837,6 +1837,56 @@
     "interpretation": false,
     "note": null,
     "checked_date": "2026-11-30",
+    "review_status": "checked-with-ai-assistance"
+  },
+  "rule-2030-anchor-budget": {
+    "kind": "commitment",
+    "statement": "The Budget of 28 October 2026 gives the rule's starting point: the value to be kept is the pension's value relative to earnings as reached in April 2029.",
+    "source_id": "budget-2026",
+    "passage": "adjusting the Triple Lock from April 2030 so that the State Pension rises each year by the highest of 2.5%, inflation, or the amount required to maintain its value relative to earnings as reached in April 2029",
+    "interpretation": false,
+    "note": "It names no measure of earnings. It is not law.",
+    "checked_date": "2026-12-01",
+    "review_status": "checked-with-ai-assistance"
+  },
+  "ncs-england-budget": {
+    "kind": "commitment",
+    "statement": "The Budget of 28 October 2026 says the care service will provide older people in England with personal care, free at the point of use.",
+    "source_id": "budget-2026",
+    "passage": "while building a National Care Service which will provide older people in England with personal care, free at the point of use",
+    "interpretation": false,
+    "note": "The first government document we found that names a nation. It says nothing about Scotland, Wales or Northern Ireland.",
+    "checked_date": "2026-12-01",
+    "review_status": "checked-with-ai-assistance"
+  },
+  "casey-2027-budget": {
+    "kind": "commitment",
+    "statement": "The Budget of 28 October 2026 says the commission will report in 2027.",
+    "source_id": "budget-2026",
+    "passage": "her Independent Commission on Adult Social Care will now report in 2027",
+    "interpretation": false,
+    "note": null,
+    "checked_date": "2026-12-01",
+    "review_status": "checked-with-ai-assistance"
+  },
+  "pc-final-feb-2027-budget": {
+    "kind": "commitment",
+    "statement": "The Budget of 28 October 2026 says the Pensions Commission's final report will be published in February 2027.",
+    "source_id": "budget-2026",
+    "passage": "the Pensions Commission’s final report will be published in February next year",
+    "interpretation": false,
+    "note": "The Budget says \"February next year\". The commission's own interim report said spring 2027.",
+    "checked_date": "2026-12-01",
+    "review_status": "checked-with-ai-assistance"
+  },
+  "obr-rule-2030-forecast": {
+    "kind": "finding",
+    "statement": "In its forecast of 28 October 2026 the Office for Budget Responsibility included the announced rule from 2030-31, and said it does not currently affect State Pension costs within the years the forecast covers.",
+    "source_id": "obr-efo-2026-10",
+    "passage": "We have incorporated the adjusted triple lock into our central medium-term forecast from 2030-31 but it does not currently affect state pension costs over the forecast period.",
+    "interpretation": false,
+    "note": "Paragraph 3.50. The report gives no estimate of the saving in later years. It says the rule \"is likely to materially reduce the growth of state pension spending over the long term relative to the current triple lock\".",
+    "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   }
 }
