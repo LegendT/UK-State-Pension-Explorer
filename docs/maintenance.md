@@ -54,7 +54,7 @@ The note was written on 30 September 2026, after the announcement of 29 Septembe
 - any government statement on which nations the care service covers;
 - any government estimate of what the care service costs.
 
-Read these parts of the reform options pages in full: on `/reform-options/`, the note at the top, the card `#opt-2030` and `#how-2030-works`. On `/reform-options/costs/`, `#saving-2030`. The whole of `/reform-options/social-care/`. Then search `src/` for "April 2030" and for `pm-care-2026-09-29` to find typed sentences elsewhere. The register entries of the announcement and the responses to it are the claims and figures with `checked_date` 2026-09-30.
+Read these parts of the reform options pages in full: on `/reform-options/`, the note at the top, the card `#opt-2030` and `#how-2030-works`. On `/reform-options/costs/`, `#saving-2030`. The whole of `/reform-options/social-care/`. Then search `src/` for "April 2030" and for `pm-care-2026-09-29` to find typed sentences elsewhere. The register entries of the announcement and the responses to it are the claims and figures whose source was published on 29 or 30 September 2026: the records of `sources.json` with that `published_date`. Their check dates differ, since some have been read again.
 
 ## The update check
 
