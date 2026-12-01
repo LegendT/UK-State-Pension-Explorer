@@ -783,7 +783,7 @@
     "inputs": [],
     "checked_date": "2026-11-30",
     "review_status": "checked-with-ai-assistance",
-    "next_review": "Each April, and sooner if the Department for Work and Pensions publishes its next benefit expenditure and caseload tables."
+    "next_review": "When the Office for Budget Responsibility publishes its next forecast and DWP updates its tables."
   },
   "sp-spend-2024-25": {
     "label": "State Pension spending, 2024/25 outturn",
@@ -2042,7 +2042,7 @@
     "passage": "Non-retired households experienced higher annual inflation than retired households in September 2026, at 3.9% and 3.7%, respectively",
     "classification": "observed-statistic",
     "provisional": true,
-    "qualifications": "The Household Costs Indices are not the Consumer Prices Index: they include mortgage interest and other costs of buying a home. This is one month's reading, not a test of whether the pension is adequate.",
+    "qualifications": "The Household Costs Indices are not the Consumer Prices Index: they include mortgage interest and other costs of buying a home. This is one month's reading, not a test of whether the pension is adequate. Official statistics in development, which can be revised.",
     "formula": null,
     "inputs": [],
     "checked_date": "2026-11-30",
@@ -2098,7 +2098,7 @@
     "passage": null,
     "classification": "derived-calculation",
     "provisional": true,
-    "qualifications": "Worked out by this site from two published index values, each rounded to one decimal place; the later one is provisional. The Household Costs Indices are not the Consumer Prices Index: they include mortgage interest and other costs of buying a home. This is one month's reading, not a test of whether the pension is adequate.",
+    "qualifications": "Worked out by this site from two published index values, each rounded to one decimal place; the later one is provisional. The Household Costs Indices are not the Consumer Prices Index: they include mortgage interest and other costs of buying a home. A change between two months five years apart, not a test of whether the pension is adequate.",
     "formula": "(149.2 ÷ 112.6 − 1) × 100",
     "inputs": [
       "hci-index-retired-2026-09",
@@ -2129,7 +2129,7 @@
     "passage": null,
     "classification": "derived-calculation",
     "provisional": true,
-    "qualifications": "Worked out by this site from two published index values, each rounded to one decimal place; the later one is provisional. The Household Costs Indices are not the Consumer Prices Index: they include mortgage interest and other costs of buying a home. This is one month's reading, not a test of whether the pension is adequate.",
+    "qualifications": "Worked out by this site from two published index values, each rounded to one decimal place; the later one is provisional. The Household Costs Indices are not the Consumer Prices Index: they include mortgage interest and other costs of buying a home. A change between two months five years apart, not a test of whether the pension is adequate.",
     "formula": "(149.5 ÷ 112 − 1) × 100",
     "inputs": [
       "hci-index-non-retired-2026-09",
