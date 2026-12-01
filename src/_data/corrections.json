@@ -1,7 +1,20 @@
 {
   "note": "Corrections to published content. Revisions by a statistics producer, changes in policy and errors made by this project are recorded separately.",
-  "errors": [],
+  "errors": [
+    {
+      "date": "2026-12-01",
+      "text": "The reform pages said we found no published analysis of who would gain and who would lose from the pension change and the care service together. That rested on a search of 30 September 2026. A model by James Meadway of Verdant was published on 6 October 2026, and we did not search again until 1 December 2026. The pages now say we found no analysis published by the government. The pensions and social care page gives Verdant's result with its limits and marks the question as answered in part."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "The reform pages said we found no current official or research estimate of the saving from a double lock. Our search of 29 September 2026 covered two research bodies, the Institute for Fiscal Studies and the Pensions Policy Institute, and no official source, so the word official went further than the search. The pages now say we found no current research estimate."
+    }
+  ],
   "policy_changes": [
+    {
+      "date": "2026-12-01",
+      "text": "The table of who decides and who is covered, on the pensions and social care page, said the announcement of the care service named no nation and that news reports said England. The Budget of 28 October 2026 names England for the care service. The table now says so."
+    },
     {
       "date": "2026-11-30",
       "text": "The overview said that next year's rate was not yet decided. The government announced the increase for 2027/28 on 28 October 2026 and published the proposed rates on 11 November 2026. The overview now gives them, labelled as announced, with the date they are due to take effect. It had been out of date since the announcement."

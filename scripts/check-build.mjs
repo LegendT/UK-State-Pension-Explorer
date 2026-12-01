@@ -159,6 +159,8 @@ for (const [id, record] of Object.entries(figures)) {
 for (const [id, record] of Object.entries(claims)) {
   if (record.kind === "not-found" ? record.source_id !== null : !sources[record.source_id]) fail(`claim ${id} has a wrong source: ${record.source_id}`);
   if (!record.passage && record.kind !== "not-found" && !record.note) fail(`claim ${id} has no passage and no note`);
+  // A not-found claim's note says what was searched and when (decision 149). The build sees a dated note; whether it names the scope is read.
+  if (record.kind === "not-found" && !/\b\d{1,2} [A-Z][a-z]+ 20\d\d\b/.test(record.note || "")) fail(`claim ${id} is a finding of absence with no dated note of the search`);
 }
 for (const [id, record] of Object.entries(sources)) {
   for (const field of ["publisher", "title", "url", "checked_date", "licence"]) if (!record[field]) fail(`source ${id} has no ${field}`);
