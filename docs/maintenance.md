@@ -23,7 +23,7 @@ Each figure has a `next_review` trigger; the 51 that had none were filled on 2 O
 | --- | --- | --- |
 | 25 February 2027 | ONS Household Costs Indices, October to December 2026. The two five-year figures are worked out from Table 14 of the reference tables, since the bulletin may not state them | `hci-*` |
 | Spring 2027, date not yet announced | Office for Budget Responsibility forecast, and the Department for Work and Pensions' benefit expenditure and caseload tables that follow it: the tables for the forecast of 28 October 2026 were added on 24 November 2026 | The four figures with `source_id` `dwp-expenditure-2026`, table `sp-spending-series`, and any costing of the rule announced for April 2030: `saving-rule-2030-*`. The forecast of 28 October 2026 gave none |
-| Spring 2027 | Pensions Commission final report | Claims `pc-*` |
+| February 2027, the Budget of 28 October 2026 says; the commission's interim report said spring 2027 | Pensions Commission final report | Claims `pc-*` |
 | Summer 2027, under the terms as updated on 25 November 2026 | Care commission report for England | The pensions and social care page, `/reform-options/social-care/` |
 | March 2027 | DWP Pensioners' Incomes and Households Below Average Income | `income-*`, `low-income-*`, `material-deprivation`, table `income-fifths` |
 | July 2027 | OBR Fiscal risks and sustainability | `sp-share-gdp-*`, `tl-share-of-rise`, `saving-*-2075`, table `sp-longrun` |
@@ -31,6 +31,7 @@ Each figure has a `next_review` trigger; the 51 that had none were filled on 2 O
 | September 2027 | ONS earnings, May to July 2027, the figure for the increase due in April 2028 | `earnings-first-estimate-2026`, replaced by a figure for 2027 |
 | October 2027 | ONS prices, year to September 2027, and the revised earnings figure for May to July 2027 | `prices-year-to-sep-2026` and `earnings-first-estimate-2026`, each replaced by a figure for 2027 |
 | October 2027 | DWP take-up estimates, financial year ending 2026; GOV.UK announces the month only | `pension-credit-take-up`, `pension-credit-unclaimed`, `pension-credit-non-recipients` |
+| October 2027 | HM Revenue and Customs, Great Britain National Insurance Fund account for the year ended 31 March 2027; the account for the year before came out on 20 October 2026, and the date is not announced | `nif-*`, claim `pay-as-you-go` |
 
 For each: update the value, period, passage, table reference and `checked_date`. When the new edition changes a value the site showed for the same period, an outturn revised or a forecast for the same year remade, keep the old value in `statistical_revisions` in the corrections log. A figure that moves to a new period is not a revision and is not logged: the page shows the period and its changed date (decision 145).
 
@@ -40,21 +41,21 @@ Rechecking a source that has not changed updates `checked_date` only. It does no
 
 `src/_data/news.json` holds the date of the note "In the news" on the overview, whose text is in `src/index.njk`. When policy status changes, rewrite the note and change `as_of`. If nobody is maintaining it, leave the date in place. Never relabel an old note as current.
 
-The note was written on 30 September 2026, after the announcement of 29 September 2026, corrected on 5 October 2026, and checked again on 8 October 2026, when the Department for Work and Pensions' factsheet and the two changes to the care commission's terms were added, and on 19 October 2026, when the new material of decision 110 was added and the status was unchanged. The first search missed an analysis the Department for Work and Pensions published with the announcement. Search GOV.UK publications as well as news, and the UK Parliament's list of Bills. Rewrite the note, the option card for the announced rule and the pensions and social care page when any of these is published:
+The note was written on 30 September 2026, after the announcement of 29 September 2026, corrected on 5 October 2026, and checked again on 8 October 2026, when the Department for Work and Pensions' factsheet and the two changes to the care commission's terms were added, and on 19 October 2026, when the new material of decision 110 was added and the status was unchanged. On 1 December 2026 it gained the Budget of 28 October 2026, which names England and gives the rule's starting point, April 2029, and the Office for Budget Responsibility's forecast of the same day; the status, an announcement with no Bill, was unchanged. The first search missed an analysis the Department for Work and Pensions published with the announcement. Search GOV.UK publications as well as news, and the UK Parliament's list of Bills. Rewrite the note, the option card for the announced rule and the pensions and social care page when any of these is published:
 
 - a Bill or draft clauses for the change to the triple lock;
 - a further change to the care commission's terms of reference, last updated on 25 November 2026;
 - the adult social care workforce plan, promised on 30 September 2026 for the end of the year;
-- a technical note from the Department for Work and Pensions or the Treasury, above all one that gives the earnings measure, the starting point or the method behind the savings;
+- a technical note from the Department for Work and Pensions or the Treasury, above all one that gives the earnings measure or the method behind the savings;
 - the next forecast from the Office for Budget Responsibility;
 - the report of the Casey commission, due in summer 2027 under its terms of reference;
-- the final report of the Pensions Commission, due in spring 2027;
+- the final report of the Pensions Commission, due in February 2027 by the Budget of 28 October 2026, in spring 2027 by the commission's interim report;
 - a statement from a party on its own site, to replace one that rests on a news report;
 - an official transcript of the Prime Minister's speech;
-- any government statement on which nations the care service covers;
+- any government statement on how pensioners in Scotland, Wales and Northern Ireland would be treated;
 - any government estimate of what the care service costs.
 
-Read these parts of the reform options pages in full: on `/reform-options/`, the note at the top, the card `#opt-2030` and `#how-2030-works`. On `/reform-options/costs/`, `#saving-2030`. The whole of `/reform-options/social-care/`. Then search `src/` for "April 2030" and for `pm-care-2026-09-29` to find typed sentences elsewhere. The register entries of the announcement and the responses to it are the claims and figures whose source was published on 29 or 30 September 2026: the records of `sources.json` with that `published_date`. Their check dates differ, since some have been read again.
+Read these parts of the reform options pages in full: on `/reform-options/`, the note at the top, the card `#opt-2030` and `#how-2030-works`. On `/reform-options/costs/`, `#saving-2030`. The whole of `/reform-options/social-care/`. Then search `src/` for "April 2030" and for `pm-care-2026-09-29` to find typed sentences elsewhere. The register entries of the announcement and the responses to it are the claims and figures whose source was published on 29 or 30 September 2026: the records of `sources.json` with that `published_date`. Their check dates differ, since some have been read again. Since 1 December 2026 the claims whose `source_id` is `budget-2026` or `obr-efo-2026-10`, both published on 28 October 2026, belong with them.
 
 ## The update check
 

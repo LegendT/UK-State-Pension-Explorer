@@ -230,15 +230,15 @@
     "licence": "Open Government Licence v3.0",
     "note": null
   },
-  "nif-account-2024-25": {
+  "nif-account-2025-26": {
     "publisher": "HM Revenue and Customs",
     "title": "Great Britain National Insurance Fund Account for the year ended 31 March 2026",
     "url": "https://www.gov.uk/government/publications/national-insurance-fund-accounts",
     "published_date": "2026-10-20",
     "updated_date": null,
-    "checked_date": "2026-11-30",
+    "checked_date": "2026-12-01",
     "licence": "Open Government Licence v3.0",
-    "note": "Cash receipts and payments basis. Great Britain only. The site uses the column for the year ended 31 March 2025 in this account, which repeats the values of the account for that year; that account left the page on 20 October 2026 and is kept by The National Archives. The values for the year ended 31 March 2026 are not yet used on the site."
+    "note": "Cash receipts and payments basis. Great Britain only. The site uses the column for the year ended 31 March 2026."
   },
   "gad-uprating-2026": {
     "publisher": "Government Actuary's Department",
@@ -1188,5 +1188,25 @@
     "checked_date": "2026-11-30",
     "licence": "Open Parliament Licence v3.0",
     "note": "The site answers automated requests with a robot check, so its passages are read in a browser (decision 140)."
+  },
+  "budget-2026": {
+    "publisher": "HM Treasury",
+    "title": "Budget 2026",
+    "url": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
+    "published_date": "2026-10-28",
+    "updated_date": null,
+    "checked_date": "2026-12-01",
+    "licence": "Open Government Licence v3.0",
+    "note": "The Budget document, in its web version, which carries no paragraph numbers. It states policy. It is not law."
+  },
+  "obr-efo-2026-10": {
+    "publisher": "Office for Budget Responsibility",
+    "title": "Economic and fiscal outlook: October 2026",
+    "url": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+    "published_date": "2026-10-28",
+    "updated_date": null,
+    "checked_date": "2026-12-01",
+    "licence": "Open Government Licence v3.0",
+    "note": "The forecast published with the Budget of 28 October 2026. It gives no costing of the rule announced for April 2030."
   }
 }

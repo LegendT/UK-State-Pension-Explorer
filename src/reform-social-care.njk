@@ -57,6 +57,8 @@ permalink: /reform-options/social-care/
   <li>{{ ("care-cap-cancelled" | claim).statement }} {{ m.c("care-cap-cancelled") }}</li>
   <li>{{ ("casey-first-terms" | claim).statement }} {{ m.c("casey-first-terms") }} {{ m.c("casey-tor-updated") }} That is the date the Prime Minister's Office gave: see <a href="#status-earlier">Earlier commitments</a>. An earlier change did not last. {{ ("casey-tor-summer-2027" | claim).statement }} {{ ("casey-tor-reinstated" | claim).statement }} {{ m.c("casey-tor-reinstated") }}</li>
   <li>{{ ("casey-affordable" | claim).statement }} {{ m.c("casey-affordable") }}</li>
+  <li>{{ ("rule-2030-anchor-budget" | claim).statement }} {{ m.c("rule-2030-anchor-budget") }} {{ ("rule-2030-anchor-budget" | claim).note }}</li>
+  <li>{{ ("ncs-england-budget" | claim).statement }} {{ m.c("ncs-england-budget") }} PA News had reported this on the day of the announcement, which names no nation. {{ m.c("ncs-england-reported") }}</li>
 </ul>
 
 <h3 id="status-earlier">Earlier commitments</h3>
@@ -64,12 +66,11 @@ permalink: /reform-options/social-care/
   <li>{{ ("labour-manifesto-tl" | claim).statement }} {{ m.c("labour-manifesto-tl") }} {{ ("tl-this-parliament" | claim).statement }} {{ m.c("tl-this-parliament") }}</li>
   <li>{{ ("casey-summer-2027" | claim).statement }} {{ ("care-funded-principle" | claim).statement }} {{ m.c("casey-summer-2027") }} {{ ("casey-summer-2027-dhsc" | claim).statement }} {{ m.c("casey-summer-2027-dhsc") }}</li>
   <li>{{ ("casey-panel" | claim).statement }} {{ m.c("casey-panel") }}</li>
-  <li>{{ ("pc-final-2027" | claim).statement }} {{ m.c("pc-final-2027") }} {{ ("pc-terms" | claim).statement }} {{ m.c("pc-terms") }}</li>
+  <li>{{ ("pc-final-2027" | claim).statement }} {{ m.c("pc-final-2027") }} {{ ("pc-final-feb-2027-budget" | claim).statement }} {{ m.c("pc-final-feb-2027-budget") }} {{ ("pc-terms" | claim).statement }} {{ m.c("pc-terms") }}</li>
 </ul>
 
 <h3 id="status-reported">Reported, not confirmed in a government document</h3>
 <ul>
-  <li>{{ ("ncs-england-reported" | claim).statement }} {{ m.c("ncs-england-reported") }}</li>
   <li>{{ ("wales-funding-reported" | claim).statement }} {{ m.c("wales-funding-reported") }}</li>
   <li>{{ ("minister-more-funding" | claim).statement }} {{ m.c("minister-more-funding") }}</li>
   <li>{{ ("minister-pc-request" | claim).statement }} {{ m.c("minister-pc-request") }} A personal newsletter, not a government document.</li>
@@ -134,7 +135,7 @@ permalink: /reform-options/social-care/
 
 {% call m.note("Why this matters: the two policies cannot yet be treated as covering the same people", 3, "why-this-matters-the-two-policies-cannot-yet-be-treated-as-c") %}
 <p>In our reading, the pension change would affect pensioners in all four nations, because the State Pension is paid across the UK. Northern Ireland sets its rates through its own orders, which we did not read.</p>
-<p>{{ ("no-ncs-nations" | claim).statement }} {{ m.c("no-ncs-nations") }} Scotland already provides free personal care. <a href="#care-now">Social care now, nation by nation</a>. Until the government says how each nation is treated, the two policies cannot be treated as covering the same people.</p>
+<p>{{ ("ncs-england-budget" | claim).statement }} {{ m.c("ncs-england-budget") }} {{ ("no-ncs-nations" | claim).statement }} {{ m.c("no-ncs-nations") }} Scotland already provides free personal care. <a href="#care-now">Social care now, nation by nation</a>. Until the government says how each nation is treated, the two policies cannot be treated as covering the same people.</p>
 {% endcall %}
 
 <h2 id="care-now">Social care now, nation by nation</h2>
@@ -205,15 +206,15 @@ permalink: /reform-options/social-care/
 <p>These ten questions were written before the announcement, as the test for any such plan. Each now shows what the announcement says.</p>
 
 <ol>
-  <li><strong>What rule would replace the triple lock, from when, and for whom?</strong> <span class="status">Answered in part.</span> The rule and the date are given. {{ ("dwp-2030-coverage" | claim).statement }} {{ m.c("dwp-2030-coverage") }} {{ ("dwp-2030-other-parts" | claim).statement }} {{ m.c("dwp-2030-other-parts") }} Neither the announcement nor the department says which measure of earnings would be used. The announcement's one example refers to 2030/31. {{ ("minister-mechanism" | claim).statement }} {{ m.c("minister-mechanism") }} The minister's anchor year is the year before the announcement's example.</li>
+  <li><strong>What rule would replace the triple lock, from when, and for whom?</strong> <span class="status">Answered in part.</span> The rule and the date are given. {{ ("dwp-2030-coverage" | claim).statement }} {{ m.c("dwp-2030-coverage") }} {{ ("dwp-2030-other-parts" | claim).statement }} {{ m.c("dwp-2030-other-parts") }} Neither the announcement nor the department says which measure of earnings would be used. The announcement's one example refers to 2030/31. {{ ("minister-mechanism" | claim).statement }} {{ m.c("minister-mechanism") }} The minister's anchor year is the year before the announcement's example. {{ ("rule-2030-anchor-budget" | claim).statement }} {{ m.c("rule-2030-anchor-budget") }}</li>
   <li><strong>What care would be covered?</strong> <span class="status">Answered in part.</span> {{ ("ncs-personal-care" | claim).statement }} {{ ("ncs-not-bed-board" | claim).statement }} It does not say whether care at home and care in a care home are treated the same.</li>
-  <li><strong>Who would be eligible?</strong> <span class="status">Answered in part.</span> Older people, based on need. No age, no level of need and no nation is given.</li>
+  <li><strong>Who would be eligible?</strong> <span class="status">Answered in part.</span> Older people, based on need. No age and no level of need is given. {{ ("ncs-england-budget" | claim).statement }} {{ m.c("ncs-england-budget") }}</li>
   <li><strong>Who loses income, who receives a service, and when?</strong> <span class="status">Not answered.</span> {{ ("no-rule-2030-distribution" | claim).statement }}</li>
   <li><strong>What are the costs and savings, and against what baseline?</strong> <span class="status">Answered in part.</span> The Department for Work and Pensions gives savings for two years, measured against keeping the triple lock, in cash and in 2025 to 2026 prices. It does not give the paths of earnings and prices behind them. {{ ("no-ncs-cost" | claim).statement }}</li>
   <li><strong>Would the saving actually be used for care?</strong> <span class="status">Answered in part.</span> The government says it will be. {{ ("ncs-savings-used" | claim).note }}</li>
   <li><strong>What pays for the early years?</strong> <span class="status">Answered in part.</span> The service is to be phased in as the saving grows, and not paid for by borrowing. {{ ("minister-more-funding" | claim).statement }}</li>
-  <li><strong>Can the service be delivered?</strong> <span class="status">Answered in part.</span> The announcement says the service will grow as staff and providers are built up. It gives no plan for that. {{ ("workforce-plan-promised" | claim).statement }} {{ m.c("workforce-plan-promised") }} The Prime Minister's Office said the commission would report in summer 2027, and the Department of Health and Social Care's news story of {{ ("dhsc-news-2026-09-30" | sourceRecord).published_date | dateText }} says by summer 2027. {{ m.c("casey-summer-2027-dhsc") }} The commission's terms say summer 2027 too, since 25 November 2026. See <a href="#status-law">In law or in a government document</a>.</li>
-  <li><strong>What happens in Scotland, Wales and Northern Ireland?</strong> <span class="status">Not answered.</span> {{ ("no-ncs-nations" | claim).statement }} The Scottish Government has put figures on how much less pensioners in Scotland could receive: <a href="#status-scotgov">What the Scottish Government said</a>.</li>
+  <li><strong>Can the service be delivered?</strong> <span class="status">Answered in part.</span> The announcement says the service will grow as staff and providers are built up. It gives no plan for that. {{ ("workforce-plan-promised" | claim).statement }} {{ m.c("workforce-plan-promised") }} The Prime Minister's Office said the commission would report in summer 2027, and the Department of Health and Social Care's news story of {{ ("dhsc-news-2026-09-30" | sourceRecord).published_date | dateText }} says by summer 2027. {{ m.c("casey-summer-2027-dhsc") }} {{ ("casey-2027-budget" | claim).statement }} {{ m.c("casey-2027-budget") }} The commission's terms say summer 2027 too, since 25 November 2026. See <a href="#status-law">In law or in a government document</a>.</li>
+  <li><strong>What happens in Scotland, Wales and Northern Ireland?</strong> <span class="status">Not answered.</span> {{ ("ncs-england-budget" | claim).statement }} {{ m.c("ncs-england-budget") }} {{ ("no-ncs-nations" | claim).statement }} The Scottish Government has put figures on how much less pensioners in Scotland could receive: <a href="#status-scotgov">What the Scottish Government said</a>.</li>
   <li><strong>What happens to people on the lowest incomes?</strong> <span class="status">Not answered.</span> {{ ("no-rule-2030-pension-credit" | claim).statement }} {{ ("dwp-2030-poverty" | claim).statement }} It puts the share at {{ m.f("dwp-2030-poverty-2025") }} in 2024 to 2025 and {{ m.f("dwp-2030-poverty-2050") }} in 2049 to 2050. {{ m.c("dwp-2030-poverty") }} {{ ("dwp-2030-poverty-conditional" | claim).statement }} Our reading: {{ ("dwp-2030-poverty-not-effect" | claim).statement }} {{ m.c("dwp-2030-poverty-not-effect") }} In a speech the Prime Minister separately said pensioners on low incomes would not pay Income Tax in this Parliament. {{ m.c("pm-speech-income-tax") }} The speech is as published by the Labour Party. GOV.UK carries no transcript. That is about tax, not the rule. See <a href="/state-pension/#tax-and-payment">tax and the State Pension</a>.</li>
 </ol>
 <p>Each answer rests on the government's announcement, unless another source is named above. {{ m.c("rule-2030") }}</p>
