@@ -83,7 +83,7 @@ A11Y_ASSESSMENT_DATE=2026-10-01 AI_CRAWLER_POLICY=allow npm run build
 | `test/` | Tests. |
 | `scripts/` | Build check, accessibility runs, tool checks, source checks, the update check, loading measurements, reference calculations. |
 | `research/` | The research record behind the registers. |
-| `docs/` | Specification, reference calculations, requirements matrix, decisions, launch dependencies, markup conventions, accessibility assessment, maintenance, handover, and the three frozen reviews. The handover holds the current state only. |
+| `docs/` | Specification, reference calculations, requirements matrix, decisions, launch dependencies, markup conventions, accessibility assessment, maintenance, and the three frozen reviews. The handover, `docs/HANDOVER.md`, holds the current state only and is kept on the owner's computer, not in the repository (decision 119). |
 | `LICENCE` | MIT for the code and the site's own writing; the figures and quoted passages stay under their sources' terms. |
 
 ## Hosting

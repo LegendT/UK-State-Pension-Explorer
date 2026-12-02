@@ -129,14 +129,24 @@
     "checked_date": "2026-12-01",
     "review_status": "checked-with-ai-assistance"
   },
-  "simple-assessment-2027": {
+  "pension-tax-allowance": {
     "kind": "commitment",
-    "statement": "The government has said that from 2027-28 pensioners whose only income is the basic or new State Pension, without increments, will not have to pay small amounts of tax through Simple Assessment. It has not published how. This is an announcement, not law.",
-    "source_id": "budget-2025",
-    "passage": "The government will ease the administrative burden for pensioners whose sole income is the basic or new State Pension without any increments so that they do not have to pay small amounts of tax via Simple Assessment from 2027-28",
+    "statement": "From April 2027 the full new State Pension for a year will be more than the Personal Allowance. The government has announced a Pension Tax Allowance for the tax years 2027 to 2028, 2028 to 2029 and 2029 to 2030: a reduction in Income Tax that leaves no tax to pay for a person over State Pension age, or reaching it in the tax year, whose total income, from any source, is no more than the full new State Pension for the year. HM Revenue and Customs would apply it without a claim, so that these people do not have small amounts of tax to pay through Simple Assessment. It is reduced, and then lost, as income rises a little above that, and some tax may then still be collected that way. The State Pension stays taxable. It is not yet law.",
+    "source_id": "hmt-pta-explainer-2026",
+    "passage": "From April 2027, if your total income is no more than the full annual value of the new State Pension, you will receive the full Pension Tax Allowance and will not be brought into paying tax because of State Pension uprating in this Parliament.",
     "interpretation": false,
-    "note": null,
-    "checked_date": "2026-12-01",
+    "note": "The explainer also says the allowance is withdrawn gradually as income rises above the full new State Pension for the year, does not change the Personal Allowance, cannot be passed to a partner, and gives no refund. That it will be legislated for in the Finance Bill 2026-27 is from Budget 2026, the document's web version. On 2 December 2026 Parliament's public interface showed a Finance Bill, Bill 173, at committee stage in the House of Commons, last updated on 1 December 2026; whether it carries the measure was not read, since the Bill's text answers automated requests with a robot check. The allowance replaces the commitment of Budget 2025, of 26 November 2025, that pensioners whose sole income is the basic or new State Pension without increments would not have to pay small amounts of tax through Simple Assessment from 2027-28, which did not say how. It is wider: it rests on total income, not on receiving the State Pension.",
+    "checked_date": "2026-12-02",
+    "review_status": "checked-with-ai-assistance"
+  },
+  "pta-commitment-budget": {
+    "kind": "commitment",
+    "statement": "The Budget of 28 October 2026 calls the Pension Tax Allowance \"meeting the government's commitment that pensioners with incomes at or under the value of the full new State Pension will not be brought into paying tax because of State Pension uprating in this Parliament\", and says it will be legislated for in the Finance Bill 2026-27. It does not name the Prime Minister's speech of 29 September 2026, and its words are not the speech's.",
+    "source_id": "budget-2026",
+    "passage": "meeting the government's commitment that pensioners with incomes at or under the value of the full new State Pension will not be brought into paying tax because of State Pension uprating in this Parliament",
+    "interpretation": false,
+    "note": "The quoted words are in the Budget's opening summary, under \"Targeted support for households\"; section 4.5, \"Additional support for households\", repeats the commitment without the word, and the entry \"Income Tax: Pension Tax Allowance\" says it will be legislated for in Finance Bill 2026-27. Searched on 2 December 2026: the web version of the Budget, through GOV.UK's content interface, for \"speech\", \"conference\", \"dragged\" and \"low-income pensioners\"; \"speech\" and \"conference\" appear only in passages on other subjects, and the other two not at all.",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance"
   },
   "paid-four-weekly": {
@@ -1205,8 +1215,8 @@
     "source_id": "speech-2026-09-29",
     "passage": "I can also confirm today our commitment to ensure that the low-income pensioners won't be dragged into paying income tax in this Parliament.",
     "interpretation": false,
-    "note": "From the speech as published by the Labour Party. GOV.UK carries no transcript. The GOV.UK news story of 29 September 2026 does not mention Income Tax.",
-    "checked_date": "2026-10-01",
+    "note": "From the speech as published by the Labour Party. GOV.UK carries no transcript. The GOV.UK news story of 29 September 2026 does not mention Income Tax. Rechecked on 2 December 2026: the passage is on the Labour Party's page, which mentions Income Tax only there; the news story, last updated on 29 September 2026, does not use the word tax; a search of GOV.UK's speeches published since 28 September 2026 found no transcript of it. The Budget of 28 October 2026 states a similar commitment in different words, shown beside this claim on the State Pension page.",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance"
   },
   "ifs-rule-2030-mechanism": {

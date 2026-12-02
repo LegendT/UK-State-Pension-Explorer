@@ -145,7 +145,7 @@
     "url": "https://www.gov.uk/government/publications/budget-2025-document/budget-2025-html",
     "published_date": "2025-11-26",
     "updated_date": "2025-11-28",
-    "checked_date": "2026-09-29",
+    "checked_date": "2026-12-02",
     "licence": "Open Government Licence v3.0",
     "note": null
   },
@@ -1198,6 +1198,16 @@
     "checked_date": "2026-12-01",
     "licence": "Open Government Licence v3.0",
     "note": "The Budget document, in its web version, which carries no paragraph numbers. It states policy. It is not law."
+  },
+  "hmt-pta-explainer-2026": {
+    "publisher": "HM Treasury",
+    "title": "Pension Tax Allowance Explainer",
+    "url": "https://www.gov.uk/government/publications/pension-tax-allowance-explainer/pension-tax-allowance-explainer",
+    "published_date": "2026-10-28",
+    "updated_date": null,
+    "checked_date": "2026-12-02",
+    "licence": "Open Government Licence v3.0",
+    "note": "Published with the Budget of 28 October 2026. It states policy. It is not law: the Budget says the allowance will be legislated for in the Finance Bill 2026-27."
   },
   "obr-efo-2026-10": {
     "publisher": "Office for Budget Responsibility",
