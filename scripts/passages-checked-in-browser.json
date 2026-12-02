@@ -3,94 +3,94 @@
   "checked": [
     {
       "id": "care-cost-free-personal",
-      "date": "2026-10-08",
-      "browser": "Chrome 154"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "care-cost-cap",
-      "date": "2026-10-08",
-      "browser": "Chrome 154"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "care-cost-universal",
-      "date": "2026-10-08",
-      "browser": "Chrome 154"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "hf-affordable",
-      "date": "2026-10-08",
-      "browser": "Chrome 154"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "hf-broad-estimate",
-      "date": "2026-10-08",
-      "browser": "Chrome 154"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "australia-assets-test",
-      "date": "2026-10-08",
-      "browser": "Chrome 154"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "care-cap-level",
-      "date": "2026-10-08",
-      "browser": "Chrome 154",
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension",
       "note": "The same passage as care-cost-cap."
     },
     {
       "id": "tl-cost-ifs-2026",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "rule-2030-counterfactual-ifs-2026",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "rule-2030-real-rise-ifs",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-rule-2030-mechanism",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-rule-2030-catch-up",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-ratchet-removed",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-smoothed-similar",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-savings-small-early",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-not-universal-care",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-floor-arbitrary",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-real-rise-slower",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "reform-response",
@@ -99,13 +99,13 @@
     },
     {
       "id": "ifs-rule-2030-illustration",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "rule-2030-needs-law",
-      "date": "2026-10-19",
-      "browser": "Chrome 155, extension"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "hf-response",
@@ -114,8 +114,8 @@
     },
     {
       "id": "kf-response",
-      "date": "2026-10-12",
-      "browser": "Chrome 154"
+      "date": "2026-12-02",
+      "browser": "Chrome 158, extension"
     },
     {
       "id": "ifs-saving-2034",

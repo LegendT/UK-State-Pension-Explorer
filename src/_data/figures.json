@@ -3115,7 +3115,7 @@
     "qualifications": "An estimate by a research charity of a general model, in 2023/24 prices. It is not the cost of any plan the government has published. The source says 'around £6bn'.",
     "formula": null,
     "inputs": [],
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance",
     "next_review": "Each April. It comes from a single study, so it changes only if the Health Foundation publishes newer work that replaces it.",
     "approximate": true
@@ -3144,7 +3144,7 @@
     "qualifications": "An estimate by a research charity of a general model, in 2023/24 prices. It is not the cost of any plan the government has published. The cost rises to around £3.5 billion by 2035/36.",
     "formula": null,
     "inputs": [],
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance",
     "next_review": "Each April. It comes from a single study, so it changes only if the Health Foundation publishes newer work that replaces it."
   },
@@ -3172,7 +3172,7 @@
     "qualifications": "An estimate by a research charity of a general model, in 2023/24 prices. It is not the cost of any plan the government has published. The source calls it 'a broad estimate only'. It assumes everyone who now pays for their own care becomes eligible and leaves out people with unmet need who might come forward. News reports in September 2026 gave a figure of £18.5 billion. We did not find the document that figure comes from.",
     "formula": null,
     "inputs": [],
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance",
     "next_review": "Each April. It comes from a single study, so it changes only if the Health Foundation publishes newer work that replaces it.",
     "approximate": true
@@ -3399,7 +3399,7 @@
     "qualifications": "An estimate by a research charity of a general model, in 2023/24 prices. It is not the cost of any plan the government has published. The cost rises to around £3.5 billion by 2035/36.",
     "formula": null,
     "inputs": [],
-    "checked_date": "2026-10-08",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance",
     "next_review": "Each April. It comes from a single study, so it changes only if the Health Foundation publishes newer work that replaces it.",
     "approximate": false
@@ -3598,7 +3598,7 @@
     "qualifications": "A difference from a counterfactual. The authors leave out the suspension of 2022 and the use of the Retail Prices Index in 2011.",
     "formula": null,
     "inputs": [],
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance",
     "next_review": "Each April. It comes from a single study, so it changes only if the Institute for Fiscal Studies publishes newer work that replaces it."
   },
@@ -3626,7 +3626,7 @@
     "qualifications": "A look back over 15 years, to show scale. It is not a forecast of the saving after 2030.",
     "formula": null,
     "inputs": [],
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance",
     "next_review": "Each April. It comes from a single study, so it changes only if the Institute for Fiscal Studies publishes newer work that replaces it."
   },
@@ -3654,7 +3654,7 @@
     "qualifications": "A look back, to show how the rule behaves. It is not a forecast.",
     "formula": null,
     "inputs": [],
-    "checked_date": "2026-09-30",
+    "checked_date": "2026-12-02",
     "review_status": "checked-with-ai-assistance",
     "next_review": "Each April. It comes from a single study, so it changes only if the Institute for Fiscal Studies publishes newer work that replaces it."
   },
