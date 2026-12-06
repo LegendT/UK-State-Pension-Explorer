@@ -10,7 +10,7 @@ Rates for the next tax year are usually announced in the autumn and confirmed in
 4. Add a source record for the new rates publication and Order.
 5. Do not publish a rate as current before its effective date. Until then it is an announced rate and must be labelled as one. Once announced, in the autumn, it is held as a figure of its own of the kind `announced-rate`, such as `nsp-full-weekly-2027`, and the overview's section "Next year's rate is announced" shows it (decision 142). In April, move its value into the current figure, add the year to `years`, set `next_year` to the following year with `decided` false, rewrite that section, and remove the announced figures and their test at the end of `test/history.test.js`. In April 2027, rewrite claim `pension-tax-allowance` on the State Pension page, which says what "will be" and is held under "Announced, not yet law": by then the allowance is in force, or it is not. On the State Pension page, under "Tax and how it is paid", rewrite the typed "so the full pension is just below it", which turns false once `nsp-full-52-weeks` moves past `personal-allowance`, and the typed note heading "Announced, not yet law": the update check lists neither, since neither names a tax year.
 6. Run `npm test`. The history test fails if a new rate does not follow from the last one, the increase and 5p rounding. If it fails, check the data before anything else.
-7. Run `python3 scripts/check-passages.py`, `npm run build` and `npm run a11y`: the update changes data that pages show.
+7. Run `npm run verify`: the update changes data that pages show.
 8. Read every page that names a tax year in its text. The worked example on the triple lock page names months and years in words. The headings and opening sentences that state what a section's figures show (W27, 13 October 2026) rest on those figures and are typed: on the State Pension page, what people receive; on living on a pension, the research budgets, spending, income and prices sections; on costs, all three sections; on social care, the sums involved. Reread each against its section after the figures change.
 9. Set `modified` in `src/_data/pageRegister.json` for each page whose content changed. Once the site is published, add a line to `policy_changes` in `src/_data/corrections.json`. Before publication there is nothing to correct: decision 40.
 10. Titles, descriptions and share images carry no amounts, so they do not change. The build fails if an amount in pounds appears in a title or description.
@@ -88,7 +88,7 @@ What no script can see, read each time: the news note, by its own section's list
 4. Search `src/` for the identifier to see every place it appears, including tables, scenarios and the news note.
 5. Add an entry to `src/_data/corrections.json` with `date` and `text` in plain words: what was wrong, what it now says, and why.
 6. If the claim cannot be corrected at once, remove it or mark it withdrawn. Do not leave a current label on a claim that is no longer supported.
-7. Run the tests, the passage check, the build and the accessibility scripts. Update `modified` for the pages affected.
+7. Run `npm run verify`. Update `modified` for the pages affected.
 8. If the figure is shared with a sister site, tell that site's owner. The sites do not share data.
 
 ## Sister-site links
@@ -97,7 +97,7 @@ Open each destination in `src/_data/links.json` when the destination site change
 
 ## After any change to markup, styles or scripts, or to data a page shows
 
-Run `npm run build` and `npm test` first, then `npm run a11y`, `npm run a11y:manual` and `npm run test:tools`, and repeat the manual checks in `docs/accessibility-assessment.md` for the parts that changed.
+Run `npm run verify`, which runs the tests, the build, the register check, `npm run test:tools`, `npm run a11y`, `npm run a11y:manual` and the check of changed passages, and saves the results with the commit in `reports/verify.json`: the handover points at that file and does not copy its totals. When the register check fails, correct the record. An entry in `scripts/register-exceptions.json` is for words that are right and that the check cannot see are right: it gives the reason and, where that is something in the source beside the passage, where it was read. A time word past its date is rewritten, not given a later date, unless it is still true. Then repeat the manual checks in `docs/accessibility-assessment.md` for the parts that changed.
 
 ## Dependencies
 

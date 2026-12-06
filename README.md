@@ -29,9 +29,11 @@ The accessibility and tool scripts use the Chrome already on the computer, throu
 | `npm run a11y` | axe-core on every page and state. Writes `reports/a11y.json`. Run it after any change to markup, styles or scripts, and after a data change that a page shows. |
 | `npm run a11y:manual` | Scripted measurements for the manual part of the accessibility assessment: reflow, text spacing, target size, keyboard, headings, the "On this page" list, the "Back to top" link, and each tool with its script blocked or held back. Run it after a layout, focus or script-loading change; `docs/maintenance.md` says when to run every check. |
 | `npm run test:tools` | Drives the four tools in a headless Chrome the way a reader does, after `npm run build`. Run it after changing a tool's script or template. |
+| `npm run verify` | The pass-or-fail checks in one run, about eight minutes: the tests, the build, the registers against their sources' words, the tool tests, both accessibility runs in Chrome, and the passages changed since `origin/main`. Writes `reports/verify.json`. GitHub runs it on each pull request and on `main` with `--no-fetch`, which leaves out the passages. It does not check a figure that has no passage against its source: `scripts/check-values.py` and a reading do. |
+| `node scripts/check-register.mjs` | After `npm run build`, looks for a number or a quotation that no recorded source words hold, a calculation that no longer follows from its inputs, and a "this year" or "now" past its date. What it lets through, with the reasons: `scripts/register-exceptions.json`. |
 | `npm run update-check` | Fetches every source and outbound link once and reports what may have gone stale (`--days`, `--today`), then runs the passage and value checks. Writes `reports/update-check.json`. What to do with each section: `docs/maintenance.md`, "The update check". |
 | `node scripts/measure-loading.mjs` | Loads five pages as a slow phone would, cold and warm, and times each tool's redraw. With no `SITE_URL` it serves `_site`, after `npm run build`; with one it measures that site, and `SITE_USER` and `SITE_PASS` sign in to the preview. |
-| `python3 scripts/check-passages.py` | Looks for every quoted passage in its live source. |
+| `python3 scripts/check-passages.py` | Looks for every quoted passage in its live source. With `--since origin/main`, only those changed since then. |
 | `python3 scripts/check-values.py` | Looks for unquoted figure values in their source text. |
 | `python3 scripts/reference.py` | Prints the reference calculations. |
 
@@ -81,7 +83,7 @@ A11Y_ASSESSMENT_DATE=2026-10-01 AI_CRAWLER_POLICY=allow npm run build
 | `src/assets/js/tools/` | The four calculators' page scripts. |
 | `src/assets/js/*.js` | The page scripts: `contents.js` marks the section being read in the "On this page" list, `back-to-top.js` fixes the "Back to top" link, `scroll-cue.js` shows "Scroll sideways for more" on a wide table or chart, `cards.js` makes the overview's cards clickable, `js-class.js` marks the page as running scripts, and `moved.js` forwards the old rule comparison's address to `/tools/compare/`. |
 | `test/` | Tests. |
-| `scripts/` | Build check, accessibility runs, tool checks, source checks, the update check, loading measurements, reference calculations. |
+| `scripts/` | The verify run, build check, register check and its exceptions, accessibility runs, tool checks, source checks, the update check, loading measurements, reference calculations. |
 | `research/` | The research record behind the registers. |
 | `docs/` | Specification, reference calculations, requirements matrix, decisions, launch dependencies, markup conventions, accessibility assessment, maintenance, and the three frozen reviews. The handover, `docs/HANDOVER.md`, holds the current state only and is kept on the owner's computer, not in the repository (decision 119). |
 | `LICENCE` | MIT for the code and the site's own writing; the figures and quoted passages stay under their sources' terms. |
