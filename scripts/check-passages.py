@@ -1,7 +1,10 @@
 """Checks that each quoted passage in the registers appears in its source.
 
 Usage: python3 scripts/check-passages.py
+       python3 scripts/check-passages.py --since origin/main
 Writes reports/passages.json. Needs network access and, for PDF sources, pdftotext.
+With --since, only the sources of passages new or changed since the branch left that commit are read, and
+the result goes to reports/passages-changed.json: the full run's report dates records (decision 150).
 
 A match shows the words are in the source. It does not show that the site reads them fairly.
 A source that refuses automated reading is reported as unreadable, not as a failure or a pass.
@@ -110,17 +113,34 @@ def check(source_id):
         rows.append(dict(kind=kind, id=key, source=source_id, result="found" if hit else "not found", detail=how, passage=passage))
     return rows
 
+report = "passages.json"
+if "--since" in sys.argv:
+    ref, report = sys.argv[sys.argv.index("--since") + 1], "passages-changed.json"
+    ref = subprocess.run(["git", "merge-base", ref, "HEAD"], capture_output=True, text=True, check=True, cwd=ROOT).stdout.strip()
+    def then(path):
+        return json.loads(subprocess.run(["git", "show", f"{ref}:{path}"], capture_output=True, text=True, check=True, cwd=ROOT).stdout)
+    old = {"figure": then("src/_data/figures.json"), "claim": then("src/_data/claims.json")}
+    old_sources = then("src/_data/sources.json")
+    def changed(source_id, kind, key, passage):
+        before = old[kind].get(key, {})
+        return (before.get("passage"), before.get("source_id")) != (passage, source_id) or old_sources.get(source_id, {}).get("url") != sources[source_id]["url"]
+    wanted = {s: kept for s, rows in wanted.items() if (kept := [row for row in rows if changed(s, *row)])}
+
 with cf.ThreadPoolExecutor(8) as pool:
     results = [row for rows in pool.map(check, wanted) for row in rows]
 
 browser = {item["id"]: item for item in json.load(open(os.path.join(ROOT, "scripts", "passages-checked-in-browser.json")))["checked"]}
+if "--since" in sys.argv:
+    # A reading made before the passage changed was of other words.
+    before = then("scripts/passages-checked-in-browser.json")["checked"]
+    browser = {key: item for key, item in browser.items() if item not in before}
 for row in results:
     if row["result"] == "unreadable" and row["id"] in browser:
         row["result"] = "found in a browser"
         row["detail"] = f'{browser[row["id"]]["browser"]}, {browser[row["id"]]["date"]}'
 
 os.makedirs(os.path.join(ROOT, "reports"), exist_ok=True)
-json.dump(results, open(os.path.join(ROOT, "reports", "passages.json"), "w"), indent=2, ensure_ascii=False)
+json.dump(results, open(os.path.join(ROOT, "reports", report), "w"), indent=2, ensure_ascii=False)
 count = lambda r: sum(1 for row in results if row["result"] == r)
 without = sum(1 for reg in (figures, claims) for rec in reg.values() if not rec.get("passage"))
 print(f"passages: {len(results)} checked. Found by this script: {count('found')}. Found in a browser by hand: {count('found in a browser')}. Not found: {count('not found')}. Source unreadable: {count('unreadable')}.")

@@ -12,7 +12,8 @@
     "a11y": "node scripts/a11y.mjs",
     "a11y:manual": "node scripts/a11y-manual-assist.mjs",
     "test:tools": "node scripts/check-tools.mjs",
-    "update-check": "node scripts/update-check.mjs"
+    "update-check": "node scripts/update-check.mjs",
+    "verify": "node scripts/verify.mjs"
   },
   "engines": {
     "node": ">=22.12"

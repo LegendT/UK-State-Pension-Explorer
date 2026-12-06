@@ -1,0 +1,51 @@
+{
+  "about": "What check-register.mjs lets through, each with its reason. An entry covers only the numbers, value, phrase or quotation it names, and fails once nothing needs it. A phrase with an until date fails after that day.",
+  "claim_numbers": {
+    "spa-67": { "numbers": ["66"], "why": "The same page is headed \"Increase in State Pension age from 66 to 67 under the Pensions Act 2014\". Read 6 December 2026." },
+    "legal-earnings-floor": { "numbers": ["150"], "why": "The number of the section, 150A, not a quantity." },
+    "tl-non-earnings-triggered": { "numbers": ["2.5"], "why": "The report says \"non-earnings elements of the lock\", which are prices and 2.5%." },
+    "ifs-rule-2030-mechanism": { "numbers": ["2.5", "3"], "why": "The rest of the same description in the article. The site refuses scripts, so this rests on the browser reading its source record gives." },
+    "yougov-rule-2030": { "numbers": ["4503", "25"], "why": "The article's method note gives 4,503 adults, read 6 December 2026. The 25% is from the chart's data, as the claim's note says." },
+    "dwp-triple-lock-coverage-now": { "numbers": ["2"], "why": "The passage names the two rates and does not count them." },
+    "ifs-rule-2030-illustration": { "numbers": ["2", "4", "2.5", "3", "10"], "why": "The figures of the Institute's worked example, beside the passage. The site refuses scripts, so this rests on the browser reading its source record gives." },
+    "spa-born-before-1960": { "numbers": ["66"], "why": "The timetable's row for these dates says \"66th birthday\". Read 6 December 2026." },
+    "spa-born-1960-61": { "numbers": ["1", "11"], "why": "The timetable's rows run from \"66 years and 1 month\" to \"66 years and 11 months\". Read 6 December 2026." },
+    "spa-born-1961-77": { "numbers": ["67"], "why": "The timetable's row for these dates gives 67. Read 6 December 2026." },
+    "spa-born-1977-78": { "numbers": ["67", "68"], "why": "The timetable's table for these dates is headed \"Increase in State Pension age from 67 to 68\". Read 6 December 2026." },
+    "spa-born-from-1978": { "numbers": ["68"], "why": "The timetable's row for these dates says \"68th birthday\". Read 6 December 2026." }
+  },
+  "figure_values": {
+    "sp-recipients": { "value": 13308000, "why": "The release's text rounds it to 13 million. The value is from its Figure 1, as research/03-public-finances.md records." },
+    "sp-share-gdp-2075-76": { "value": 8.6, "why": "The report's text rounds it to 9 per cent. The value is from the table its record names." }
+  },
+  "quotations": {
+    "as set out in the written ministerial statement": "Note of source dwp-rates-2027-28. The words are on the publication's front page, one level up from the address the record gives. Read 6 December 2026.",
+    "income tax reduction for individuals who have attained state pension age": "Note of claim pension-tax-allowance: the title of clause 24 of the Finance Bill, read in a browser on 2 December 2026, as the note says.",
+    "targeted support for households": "Note of claim pta-commitment-budget: a heading of the Budget. Read 6 December 2026.",
+    "additional support for households": "Note of claim pta-commitment-budget: a heading of the Budget. Read 6 December 2026.",
+    "income tax: pension tax allowance": "Note of claim pta-commitment-budget: an entry of the Budget. Read 6 December 2026.",
+    "moving from a triple to a double lock does little to long-run state pension affordability": "Note of claim no-costed-double-lock: the title of an article that is not a source.",
+    "adult social care commission": "Note of claim no-rule-2030-detail: words searched for.",
+    "from a welfare state to a working state": "Note of claim no-rule-2030-detail: the title of a report that is not a source.",
+    "no decisions have been made on the funding of the national care service in england": "Note of claim no-ncs-cost: the answer to written question 35877, read on 1 December 2026, as the note says.",
+    "will depend on a wide range of factors": "Note of claim no-rule-2030-pension-credit: the answer to written question 34755, read on 1 December 2026, as the note says.",
+    "is likely to materially reduce the growth of state pension spending over the long term relative to the current triple lock": "Note of claim obr-rule-2030-forecast: paragraph 3.50 of its source. Read 6 December 2026."
+  },
+  "time_words": {
+    "sp-spend-2026-27": { "phrases": ["current year forecast"], "until": "2027-03-31", "why": "The current year is 2026/27." },
+    "tl-cost-rf-gross-2026": { "phrases": ["State Pension spending this year"], "until": "2027-03-31", "why": "This year is 2026-27." },
+    "rule-2030-vs-tl-rf": { "phrases": ["the pension would be this year", "the State Pension this year"], "until": "2027-03-31", "why": "This year is 2026-27." },
+    "dwp-triple-lock-coverage-now": { "phrases": ["the same two rates now"], "until": "2030-03-31", "why": "Now is before the rule announced for April 2030." },
+    "sp-share-gdp-2075-76": { "phrases": ["if current policy continued"], "until": null, "why": "Policy at the time of the projection, whose date the record gives." },
+    "saving-earnings-ifs-2050": { "phrases": ["its current share of"], "until": null, "why": "The share at the time of the estimate, whose date the record gives." },
+    "care-eng-spend-gross": { "phrases": ["Gross current expenditure"], "until": null, "why": "Current expenditure, the accounting term." },
+    "saving-rule-2030-2040-ifs": { "phrases": ["in today's terms"], "until": null, "why": "In today's terms, the Institute's phrase for the size of the economy at the time of its estimate." },
+    "pay-as-you-go": { "phrases": ["contributions paid this year meet the cost of benefits paid this year"], "until": null, "why": "Any year: how the scheme works." },
+    "overseas-return": { "phrases": ["goes up to the current rate if the person returns"], "until": null, "why": "Whichever rate is current on the person's return." },
+    "rf-income-same-level": { "phrases": ["a typical pensioner household now has"], "until": null, "why": "Reported words, dated by their source." },
+    "ppi-future-workers": { "phrases": ["for today's workers than for today's pensioners"], "until": null, "why": "Today's workers and pensioners, the Institute's argument." },
+    "no-costed-double-lock": { "phrases": ["no current research estimate"], "until": null, "why": "A finding of absence, whose note dates each search." },
+    "verdant-gains-2047": { "phrases": ["care needs are not now met"], "until": null, "why": "Needs not met at the time of the model, dated by its source." },
+    "obr-rule-2030-forecast": { "phrases": ["does not currently affect"], "until": null, "why": "Reported words of a forecast the statement dates." }
+  }
+}
