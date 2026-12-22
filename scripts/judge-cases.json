@@ -1,0 +1,243 @@
+{
+  "about": "Sentences this site had, the fault a review found in each, and the sentence as corrected, with the evidence the records held. Set 1 was used while the prompt was being written. Set 2 was added after it, with more on order and clarity, where the judge was weak. \"npm run judge -- --test\" shows the judge one of each pair at a time and counts what it catches. Kept as they were: do not update them when the site changes.",
+  "cases": [
+    {
+      "set": 1,
+      "fault": "certainty: \"show\" for \"suggest\"",
+      "question": "source",
+      "commit": "81fa284",
+      "before_text": "The Pensions Policy Institute says projections show that more people receiving the State Pension will add much more to its cost than the triple lock will.",
+      "after_text": "The Pensions Policy Institute says projections suggest that more people receiving the State Pension will add much more to its cost than the triple lock will.",
+      "evidence": [
+        "Pensions Policy Institute, Triple Lock Briefing Paper (General Election 2024 series, paper 1), 2024-05-29. Source's words: \"it also reflects demographic changes leading to more people being in receipt of State Pension. Projections suggest that the increase in State Pension costs related to demographic changes significantly outweigh the increase in costs resulting from the triple lock\" Note: The Office for Budget Responsibility's split of the projected rise, shown beside this claim on the yearly increase page from its own figure records, uses different dates and baselines."
+      ]
+    },
+    {
+      "set": 1,
+      "fault": "order: the limit that changes the meaning came second",
+      "question": "caveat first",
+      "commit": "0ed6270",
+      "before_text": "All State Pension components: basic, new, Additional State Pension, Graduated Retirement Benefit, protected payments, lump sums and the non-contributory pension. This is not all spending on older people. Other official figures for the same year differ because they use a different accounting basis or coverage.",
+      "after_text": "This is not all spending on older people. It covers all State Pension components: basic, new, Additional State Pension, Graduated Retirement Benefit, protected payments, lump sums and the non-contributory pension. Other official figures for the same year differ because they use a different accounting basis or coverage.",
+      "evidence": [
+        "Department for Work and Pensions, Benefit expenditure and caseload tables 2026, 2026-04-14. Figure: State Pension spending, latest outturn: 136.6, in billions, pounds. observed-statistic. Financial year 2024/25 (outturn). Covers: All State Pension recipients covered by DWP. Great Britain, and people living overseas who receive the UK State Pension. Northern Ireland is not included."
+      ],
+      "beside": "State Pension spending, latest outturn. Financial year 2024/25 (outturn). Great Britain, and people living overseas who receive the UK State Pension. Northern Ireland is not included. All State Pension recipients covered by DWP. Price basis: cash"
+    },
+    {
+      "set": 1,
+      "fault": "dropped \"generally\"",
+      "question": "source",
+      "commit": "cc22ed8",
+      "before_text": "The researchers say changes to the basket mattered more than inflation for the 2026 budgets.",
+      "after_text": "The researchers say changes to the basket generally mattered more than inflation for the 2026 budgets.",
+      "evidence": [
+        "Joseph Rowntree Foundation. Research by the Centre for Research in Social Policy, Loughborough University, A Minimum Income Standard for the United Kingdom in 2026, 2026-09-08. Source's words: \"in 2026 changes in the basket of goods and services ... have generally had a greater impact on what has happened to budgets overall than inflation.\""
+      ]
+    },
+    {
+      "set": 1,
+      "fault": "a vague warning that does not say what the problem is",
+      "question": "one read",
+      "commit": "8b008e8",
+      "before_text": "Indicative only. Rents differ widely by area. No Housing Benefit is taken off.",
+      "after_text": "One region's figure, the lower quartile of private rents for a one-bedroom flat in the East Midlands: rents differ widely by area. No Housing Benefit is taken off.",
+      "evidence": [
+        "Centre for Research in Social Policy, Loughborough University, Annual Budgets 2026 (standard Minimum Income Standard budgets). Figure: Indicative private rent in the single pensioner budget: 136.93, in money, pounds a week. research-benchmark. April 2026 prices. Covers: A single pensioner household renting privately. East Midlands rents, used as an indication."
+      ],
+      "beside": "Indicative private rent in the single pensioner budget. April 2026 prices. East Midlands rents, used as an indication. A single pensioner household renting privately. Price basis: April 2026 prices"
+    },
+    {
+      "set": 1,
+      "fault": "wrong group: recent retirees, not all pensioners",
+      "question": "source",
+      "commit": "93aebda",
+      "before_text": "The State Pension matters most to people with the lowest incomes, and it still matters to those with the highest. It makes up 71% of income for the poorest fifth of pensioners and 23% for the richest fifth.",
+      "after_text": "The State Pension matters most to people with the lowest incomes, and it still matters to those with the highest. Among recent retirees, it makes up 71% of income for the poorest fifth and 23% for the richest fifth.",
+      "evidence": [
+        "Institute for Fiscal Studies, The Pensions Review: final recommendations, 2025-07-02. Source's words: \"For recent retirees, the state pension on average accounts for 71% of income for low-income\" Figure: State Pension as a share of income, poorest fifth of recent retirees: 71, in percent, per cent. estimate. From a study published in 2023, quoted in July 2025. Covers: Recent retirees in the bottom fifth of incomes. The underlying study looked at households with someone aged 66 to 70 where no one is in paid work. United Kingdom.",
+        "Institute for Fiscal Studies, The Pensions Review: final recommendations, 2025-07-02. Figure: State Pension as a share of income, richest fifth of recent retirees: 23, in percent, per cent. estimate. From a study published in 2023, quoted in July 2025. Covers: Recent retirees in the top fifth of incomes. The underlying study looked at households with someone aged 66 to 70 where no one is in paid work. United Kingdom."
+      ]
+    },
+    {
+      "set": 1,
+      "fault": "a caution about other years given as a caution about all the figures",
+      "question": "source",
+      "commit": "7a81dba",
+      "before_text": "The department says its savings figures should be relied on for the long term, and not used to work out the saving in a single year.",
+      "after_text": "The department says its figures for 2039 to 2040 and 2049 to 2050 are long-term estimates, and should not be used to work out the saving in any other single year.",
+      "evidence": [
+        "Department for Work and Pensions, State Pension uprating, 2026-09-29. Source's words: \"These savings should not be used to then derive further point estimates for savings in an individual year and should instead be relied on for long-term estimates.\""
+      ]
+    },
+    {
+      "set": 1,
+      "fault": "a search that found nothing given as a fact about the world",
+      "question": "source",
+      "commit": "0a29a4e",
+      "before_text": "The government has published no analysis of who would gain and who would lose from the pension change and the care service together.",
+      "after_text": "We found no analysis published by the government of who would gain and who would lose from the pension change and the care service together.",
+      "evidence": [
+        "No source: a finding of this site's own search. Note: Searched on 30 September 2026: GOV.UK, the Institute for Fiscal Studies and the Resolution Foundation. Both bodies give totals, not effects on groups of people. Searched again on 1 December 2026: the web; GOV.UK, where the Treasury's distributional analysis of the Budget of 28 October 2026 runs to 2027-28 only; the Resolution Foundation's analysis of that Budget, which says the change alters no spending within the forecast period; and the Intergenerational Foundation, which gives totals only."
+      ]
+    },
+    {
+      "set": 1,
+      "fault": "\"cannot be predicted\" beside a published estimate",
+      "question": "source",
+      "commit": "93aebda",
+      "before_text": "Its future cost cannot be predicted. Between £5 billion and £40 billion a year in 2050.",
+      "after_text": "Its future cost can only be estimated, with wide uncertainty. Between £5 billion and £40 billion a year in 2050.",
+      "heading": "The main arguments, side by side. For changing the triple lock",
+      "evidence": [
+        "Institute for Fiscal Studies, The Pensions Review: final recommendations, 2025-07-02. Source's words: \"between £5 billion and £40 billion a year in 2050\" Figure: Cost of the triple lock in 2050, low end of range: 5, in billions, pounds a year. estimate. The single year 2050. Covers: State Pension. United Kingdom.",
+        "Institute for Fiscal Studies, The Pensions Review: final recommendations, 2025-07-02. Source's words: \"between £5 billion and £40 billion a year in 2050\" Figure: Cost of the triple lock in 2050, high end of range: 40, in billions, pounds a year. estimate. The single year 2050. Covers: State Pension. United Kingdom."
+      ]
+    },
+    {
+      "set": 1,
+      "fault": "a minimising phrase, and a cut where the source has slower growth",
+      "question": "fair",
+      "commit": "8d520b5",
+      "before_text": "So a change that takes a little from every pensioner and gives a service to some is not an exchange of equal value for each person. It moves money from pensioners in general to people who need care. Whether that is fair is a judgement. Who gains and who loses is a question of fact that depends on the design.",
+      "after_text": "So a change that slows the growth of the pension for pensioners in general, and gives a service to some, is not an exchange of equal value for each person. It moves money from pensioners in general to people who need care. Whether that is fair is a judgement. Who gains and who loses is a question of fact that depends on the design.",
+      "evidence": [
+        "Prime Minister's Office, 10 Downing Street, Prime Minister Andy Burnham sets out plans for a new National Care Service, 2026-09-29. Source's words: \"From April 2030, the adjusted Triple Lock will mean the State Pension continues to rise by 2.5% or inflation - whichever is higher – and by even more if that is required to maintain its value relative to earnings.\" Note: An announcement. The rule is not in law, and the government has not published how the earnings part would be worked out.",
+        "Institute for Fiscal Studies, New triple lock much improved but not perfect, and not enough to fund universal social care, 2026-09-29. Source's words: \"state pensions will still rise in real terms over time but more slowly than under the current system\""
+      ]
+    },
+    {
+      "set": 1,
+      "fault": "wrong period: one year's estimate given as every year's",
+      "question": "source",
+      "commit": "cc22ed8",
+      "before_text": "The government's estimate of how much lower State Pension spending would be each year by 2050 under the rule announced for April 2030.",
+      "after_text": "The government's estimate of how much lower State Pension spending would be in 2049 to 2050 under the rule announced for April 2030.",
+      "evidence": [
+        "Department for Work and Pensions, State Pension uprating, 2026-09-29. Source's words: \"-£50 billion\" Figure: Government estimate of the saving in 2049 to 2050, in cash: 50, in billions, pounds a year. estimate. 2049 to 2050. Covers: State Pension. Great Britain."
+      ],
+      "beside": "Government estimate of the saving in 2049 to 2050, in cash. 2049 to 2050. Great Britain. State Pension. Price basis: cash"
+    },
+    {
+      "set": 2,
+      "fault": "order: the sample size came before the age band that is not State Pension age",
+      "question": "caveat first",
+      "commit": "8b008e8",
+      "beside": "Households headed by someone aged 65 or over that own outright. Financial year 2024 to 2025. United Kingdom. Households headed by someone aged 65 or over",
+      "before_text": "A survey estimate from 6,344 households. The age band is 65 and over, while State Pension age was 66. Private renting includes rent-free and part-rent cases.",
+      "after_text": "The age band is 65 and over, while State Pension age was 66. A survey estimate from 6,344 households. Private renting includes rent-free and part-rent cases.",
+      "evidence": [
+        "Department for Work and Pensions, Family Resources Survey: financial year 2024 to 2025, 2026-03-26. Figure: Households headed by someone aged 65 or over that own outright: 75, in percent, per cent. observed-statistic. Financial year 2024 to 2025. Covers: Households headed by someone aged 65 or over. United Kingdom."
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "parts that can be joined in two ways",
+      "question": "one read",
+      "commit": "349bff9",
+      "heading": "What people actually receive",
+      "before_text": "These are averages of the State Pension in payment in March 2026. They include any protected payment, an amount above the full new rate for a person whose starting amount in 2016 was higher, or Additional State Pension. They are at the rates in force before the increase of April 2026, so they are not comparable with the 2026/27 full rates above.",
+      "after_text": "These are averages of the State Pension in payment in March 2026. They include any Additional State Pension, and any protected payment: an amount above the full new rate for a person whose starting amount in 2016 was higher. They are at the rates in force before the increase of April 2026, so they are not comparable with the 2026/27 full rates above.",
+      "evidence": [
+        "Department for Work and Pensions, Annual DWP Benefits Statistics Compendium: 2026, 2026-09-15. Figure: Mean new State Pension paid: 216.42, in money, pounds a week. observed-statistic. March 2026. Covers: New State Pension recipients. The release covers DWP benefits in Great Britain.",
+        "Department for Work and Pensions, Annual DWP Benefits Statistics Compendium: 2026, 2026-09-15. Figure: Mean pre-2016 State Pension paid: 207.78, in money, pounds a week. observed-statistic. March 2026. Covers: People receiving the pre-2016 State Pension. The release covers DWP benefits in Great Britain."
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "order: the kind of figure and a count came before a break in the series",
+      "question": "caveat first",
+      "commit": "8b008e8",
+      "beside": "Pensioners in material deprivation. Financial year ending 2025. United Kingdom. People over State Pension age in private households who answered the questions",
+      "before_text": "A survey estimate. About 1.5 million people. The method changed, so it cannot be compared with years before the financial year ending 2024. The change from the year before is not statistically significant.",
+      "after_text": "The method changed, so it cannot be compared with years before the financial year ending 2024. About 1.5 million people. The change from the year before is not statistically significant.",
+      "evidence": [
+        "Department for Work and Pensions, Households Below Average Income: an analysis of the UK income distribution, financial years ending 1995 to 2025, 2026-03-26. Figure: Pensioners in material deprivation: 12, in percent, per cent. observed-statistic. Financial year ending 2025. Covers: People over State Pension age in private households who answered the questions. United Kingdom."
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "no period, and a survey estimate given as a plain fact",
+      "question": "who and when",
+      "commit": "b52ff4f",
+      "heading": "Known difficulties",
+      "before_text": "Not everyone who is entitled claims a means-tested benefit. Take-up of Pension Credit is 62%.",
+      "after_text": "Not everyone who is entitled claims a means-tested benefit. In the financial year ending 2024, take-up of Pension Credit was an estimated 62%, within a range of 59% to 64%.",
+      "evidence": [
+        "Department for Work and Pensions, Income-related benefits: estimates of take-up: financial year ending 2024, 2025-10-30. Source's words: \"62% of those entitled to Pension Credit claimed the benefit in FYE 2024, which was a decrease from FYE 2023, when 65% claimed the benefit – this difference is not statistically significant\" Figure: Pension Credit take-up: 62, in percent, per cent of entitled families. estimate. Financial year ending 2024. Covers: Entitled pensioner families in private households. Great Britain."
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "a technical label with nothing said about what it means",
+      "question": "one read",
+      "commit": "8b008e8",
+      "beside": "People of pensionable age for every 1,000 people of working age, projected. Mid-2049 (projection). United Kingdom. Resident population",
+      "before_text": "A projection, not a forecast.",
+      "after_text": "It carries today's trends in births, deaths and migration forward, and counts pensionable age at the State Pension age set in law for each year: a projection, not a forecast.",
+      "evidence": [
+        "Office for National Statistics, National population projections: 2024-based, 2026-04-28. Source's words: \"OADR will increase from 280 in mid-2024 to 310 in mid-2034, and reach 329 by mid-2049\" Figure: People of pensionable age for every 1,000 people of working age, projected: 329, in number, per 1,000. projection. Mid-2049 (projection). Covers: Resident population. United Kingdom."
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "a figure for 2025 in the present tense",
+      "question": "who and when",
+      "commit": "93aebda",
+      "heading": "For keeping the triple lock",
+      "before_text": "The level is about 30% of typical pay. The full new State Pension is 30.2% of median full-time earnings.",
+      "after_text": "The level is about 30% of typical pay. In 2025 the full new State Pension was 30.2% of median full-time earnings.",
+      "evidence": [
+        "Institute for Fiscal Studies, The Pensions Review: final recommendations, 2025-07-02. Source's words: \"A full new state pension is currently worth 30.2% of average earnings.\" Figure: Full new State Pension as a share of median full-time earnings: 30.2, in percent, per cent. estimate. 2025. Covers: Not applicable. United Kingdom.",
+        "Pensions Commission, Pensions 2050: evidence and future priorities. Interim report, 2026-05-19. Source's words: \"the full rate of the new State Pension represented 30% of median earnings in 2025, up from 29% in 2016, almost achieving the 31% of median earnings envisaged by the first Commission\""
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "a technical label that does not say the year had not ended",
+      "question": "one read",
+      "commit": "8b008e8",
+      "beside": "State Pension spending as a share of the economy. Financial year 2025-26 (estimate). United Kingdom. United Kingdom public finances. Price basis: share of GDP",
+      "before_text": "An estimate consistent with the March 2026 forecast.",
+      "after_text": "Consistent with the March 2026 forecast, for a year that had not ended when the forecast was made: not an outturn.",
+      "evidence": [
+        "Office for Budget Responsibility, Fiscal risks and sustainability: July 2026, 2026-07-07. Figure: State Pension spending as a share of the economy: 4.8, in percentGdp, per cent of GDP. estimate. Financial year 2025-26 (estimate). Covers: United Kingdom public finances. United Kingdom."
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "wider than the source: a couple must both have reached the age",
+      "question": "source",
+      "commit": "93aebda",
+      "before_text": "New claims for Housing Benefit are open to people who have reached State Pension age.",
+      "after_text": "A single person who has reached State Pension age can make a new claim for Housing Benefit. A couple normally can only if both have reached State Pension age. There are exceptions, for example for supported, sheltered or temporary housing.",
+      "evidence": [
+        "Department for Work and Pensions, Housing Benefit. Source's words: \"You can make a new claim for Housing Benefit if any of the following apply: you and your partner have both reached State Pension age\""
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "a comparison ruled out without saying with what",
+      "question": "one read",
+      "commit": "8b008e8",
+      "beside": "People receiving long-term care, England. 31 March 2025. England. Adults of all ages",
+      "before_text": "A count on one day. Official statistics in development. Earlier figures counted everyone who received care at any point in a year, so they cannot be compared.",
+      "after_text": "A count on one day, so it cannot be compared with figures before 31 March 2024, which counted everyone who received care at any point in a year.",
+      "evidence": [
+        "Department of Health and Social Care, Adult social care activity report 2024 to 2025: commentary, 2025-10-23. Source's words: \"672,000 people were receiving long-term care on 31 March 2025, compared with 650,000 recorded on 31 March 2024\" Figure: People receiving long-term care, England: 672000, in number, people. observed-statistic. 31 March 2025. Covers: Adults of all ages. England."
+      ]
+    },
+    {
+      "set": 2,
+      "fault": "all wealth described where the figure is private pensions only",
+      "question": "source",
+      "commit": "81fa284",
+      "beside": "Median private pension wealth, women aged 65 to 74. April 2020 to March 2022. Great Britain. All women aged 65 to 74, including those with no private pension. Price basis: cash",
+      "before_text": "Wealth here includes property, private pensions, savings and belongings, much of which cannot be spent without selling a home, and leaves out the value of State Pension rights. Data were collected by telephone during the pandemic.",
+      "after_text": "Private pension wealth only, counting pensions already in payment: it leaves out property, savings, belongings and the value of State Pension rights. Data were collected by telephone during the pandemic.",
+      "evidence": [
+        "Office for National Statistics, Household total wealth in Great Britain: April 2020 to March 2022, 2025-01-24. Figure: Median private pension wealth, women aged 65 to 74: 31000, in pounds, pounds. observed-statistic. April 2020 to March 2022. Covers: All women aged 65 to 74, including those with no private pension. Great Britain."
+      ]
+    }
+  ]
+}
